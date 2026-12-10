@@ -135,6 +135,10 @@ class ApiError(Exception):
     pass
 
 
+class ConnError(ApiError):
+    """서버에 아예 연결이 안 됨(키·응답 문제가 아니라 잠깐 끊긴 것)."""
+
+
 def log(*a):
     print(*a, flush=True)
 
@@ -184,7 +188,7 @@ def fetch(url, params, tries=3):
             last = e
             time.sleep(2 * (i + 1))
     code = getattr(last, 'code', '')
-    raise ApiError(f'{urllib.parse.urlsplit(url).netloc} 연결 실패 ({type(last).__name__} {code})'.strip())
+    raise ConnError(f'{urllib.parse.urlsplit(url).netloc} 연결 실패 ({type(last).__name__} {code})'.strip())
 
 
 # ---------- 작은 도우미 ----------
@@ -770,7 +774,12 @@ def main_dart():
         return 0
     allj = jload(os.path.join(OUT, 'all.json'), {})
     caps = {r[0]: r[5] for r in allj.get('items') or [] if isinstance(r, list) and len(r) >= 6}
-    rows = disclosures(caps)
+    try:
+        rows = disclosures(caps)
+    except ConnError as e:
+        # 저녁 실행만 해당: 공시 서버가 잠깐 끊긴 거라 실패로 끝내지 않아요. 다음 아침 실행이 다시 받아요.
+        log('공시 서버에 연결이 안 돼서 이번 저녁 공시는 건너뛰어요(다음 실행에서 다시 받아요):', e)
+        return 0
     changed = save_dart(rows)
     log(f"끝: 공시 {len(rows)}건 · 바뀐 파일 {changed}개 · DART {CALLS['dart']}번")
     return 0

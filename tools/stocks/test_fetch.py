@@ -11,6 +11,7 @@ import os
 import shutil
 import sys
 import tempfile
+import urllib.error
 import urllib.parse
 import zipfile
 
@@ -335,6 +336,22 @@ def main():
            and all(x[6] == by[x[1]][5] for x in de['items']) and de['updated'].startswith('2026-11-27T18:40'))
         with open(os.path.join(tmp, 'stocks', 'dart.json'), 'w', encoding='utf-8') as f:
             f.write(F['dart.json'])
+
+        # 2-3) 저녁: 공시 서버가 끊기면 실패 대신 건너뜀, 키 오류는 그대로 실패
+        def down(url, params):
+            if 'opendart' in url:
+                raise urllib.error.URLError('down')
+            return fake(url, params)
+        m.HTTP, m.NOW, sleep0 = down, dt.datetime(2026, 11, 27, 18, 40, tzinfo=m.KST), m.time.sleep
+        m.time.sleep = lambda s: None
+        rc, log = run(m, tmp, dart_only=True)
+        ok('공시만: 서버 끊기면 실패 없이 건너뜀', rc == 0 and files(tmp) == F and '건너뛰어요' in log, log.strip()[-60:])
+        fake_k = Fake(names, last)
+        fake_k.fail_dart = True
+        m.HTTP = fake_k
+        rc, log = run(m, tmp, dart_only=True)
+        m.time.sleep, m.HTTP, m.NOW = sleep0, fake, dt.datetime(2026, 11, 26, 14, 10, tzinfo=m.KST)
+        ok('공시만: 키 오류는 그대로 실패로 알려 줌', rc == 1 and files(tmp) == F, log.strip()[-60:])
 
         # 3) 다음 거래일
         fake2 = Fake(names, dt.date(2026, 11, 26))
