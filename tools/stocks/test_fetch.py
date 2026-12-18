@@ -233,7 +233,7 @@ def main():
         ok('첫 실행 성공', rc == 0, log.strip().splitlines()[-1] if log.strip() else '')
         ok('로그에 키가 안 찍힘', FAKE_FSC not in log and FAKE_DART not in log and 'abc+def' not in log)
         fsc_urls = {c[0] for c in fake.calls if 'apis.data.go.kr' in c[0]}
-        ok('시세는 새 주소(V2)로 받음', fsc_urls == {m.FSC_URLS[0]} and '_V2/getStockPriceInfo_V2' in m.FSC_URLS[0] and '새 주소(V2)' in log, str(fsc_urls))
+        ok('시세는 새 주소(V3)로 받음', fsc_urls == {m.FSC_URLS[0]} and '_V3/getStockPriceInfo_V3' in m.FSC_URLS[0] and '새 주소(V3)' in log, str(fsc_urls))
         idx = json.loads(F['index.json'])
         ok('index: 기준일·Client ID·출처', idx['asof'] == '2026-11-25' and idx['cid'] == 'idPublic123' and len(idx['src']) == 2)
         sam = json.loads(F['005930.json'])
@@ -426,7 +426,7 @@ def main():
         # 6-1) 예전에 받은 키(옛 주소에만 등록) → 옛 주소로 넘어가서 받음
         class OldKeyFake(Fake):
             def __call__(self, url, params):
-                if '_V2' in url:
+                if '_V2' in url or '_V3' in url:
                     self.calls.append((url, dict(params)))
                     return b'<OpenAPI_ServiceResponse><cmmMsgHeader><errMsg>SERVICE ERROR</errMsg><returnAuthMsg>SERVICE_KEY_IS_NOT_REGISTERED_ERROR</returnAuthMsg><returnReasonCode>30</returnReasonCode></cmmMsgHeader></OpenAPI_ServiceResponse>'
                 return super().__call__(url, params)
@@ -438,9 +438,28 @@ def main():
         m4.HTTP = f4
         rc, log = run(m4, tmp4)
         v2n = len([c for c in f4.calls if '_V2' in c[0]])
+        v3n = len([c for c in f4.calls if '_V3' in c[0]])
         ok('옛 키: 옛 주소로 넘어가서 성공', rc == 0 and '005930.json' in files(tmp4) and '옛 주소' in log, log.strip().splitlines()[-1] if log.strip() else '')
-        ok('옛 키: 새 주소는 처음 한 번만 시도', v2n == 1, f'{v2n}번')
+        ok('옛 키: 새 주소는 처음 한 번만 시도', v2n == 1 and v3n == 1, f'V3 {v3n}번 · V2 {v2n}번')
         shutil.rmtree(tmp4)
+
+        # 6-1b) V2에만 등록된 키(12/17 V3 전환 전에 받은 키) → V2로 넘어가서 받음
+        class V2KeyFake(Fake):
+            def __call__(self, url, params):
+                if '_V3' in url:
+                    self.calls.append((url, dict(params)))
+                    return b'<OpenAPI_ServiceResponse><cmmMsgHeader><errMsg>SERVICE ERROR</errMsg><returnAuthMsg>SERVICE_KEY_IS_NOT_REGISTERED_ERROR</returnAuthMsg><returnReasonCode>30</returnReasonCode></cmmMsgHeader></OpenAPI_ServiceResponse>'
+                return super().__call__(url, params)
+        tmp5 = tempfile.mkdtemp()
+        shutil.copy(os.path.join(REPO, 'market.json'), tmp5)
+        m5b = load({'DATA_GO_KR_KEY': FAKE_FSC, 'DART_API_KEY': FAKE_DART})
+        m5b.NOW = dt.datetime(2026, 11, 26, 14, 10, tzinfo=m5b.KST)
+        f5 = V2KeyFake(names, last)
+        m5b.HTTP = f5
+        rc, log = run(m5b, tmp5)
+        v3n = len([c for c in f5.calls if '_V3' in c[0]])
+        ok('V2 키: V2 주소로 넘어가서 성공', rc == 0 and '005930.json' in files(tmp5) and 'V2 주소' in log and v3n == 1, f'V3 {v3n}번')
+        shutil.rmtree(tmp5)
 
         # 7) 도메인 거르기·달력 개월 계산
         ok('블로그·홈페이지 빌더 주소는 도메인 비움',

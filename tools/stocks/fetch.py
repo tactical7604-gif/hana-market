@@ -34,8 +34,11 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, 'stocks')
 KST = dt.timezone(dt.timedelta(hours=9))
-# 새로 신청한 키는 V2 주소에만 등록돼요(옛 주소로 부르면 '30 등록되지 않은 서비스키'). 예전에 받은 키를 위해 옛 주소도 차례로 시도해요.
+# 키는 신청한 버전 주소에만 등록돼요(다른 주소로 부르면 '30 등록되지 않은 서비스키').
+# 2026-12-17 포털이 V3로 바꿨어요. V3에 등록된 키면 V3로, 아니면 V2 → 옛 주소 차례로 시도해요.
+# V3 상세기능 이름(getStockPriceInfo_V3)은 V2 규칙을 따른 추정이에요. 첫 실행 로그의 '시세 주소'로 확인해요.
 FSC_URLS = [
+    'https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V3/getStockPriceInfo_V3',
     'https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2',
     'https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo',
 ]
@@ -307,7 +310,7 @@ def fsc(params):
             errs.append(str(e))
             continue
         FSC_OK['url'] = url
-        log('시세 주소: ' + ('새 주소(V2)' if '_V2' in url else '옛 주소'))
+        log('시세 주소: ' + ('새 주소(V3)' if '_V3' in url else 'V2 주소' if '_V2' in url else '옛 주소'))
         return out
     raise ApiError(' / '.join(dict.fromkeys(errs)))
 
