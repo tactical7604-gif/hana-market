@@ -37,7 +37,7 @@ jobs:
       # (윈도우 PowerShell 5가 한글을 깨뜨릴 수 있어서 이 단계 로그만 영어로 써요.)
       - name: Git·파이썬 위치 찾기 (윈도우)
         if: runner.os == 'Windows'
-        shell: powershell
+        shell: powershell -NoLogo -NoProfile -NonInteractive -ExecutionPolicy Bypass -File {0}
         run: |
           $found = @()
           $gitDirs = @("$env:ProgramFiles\Git\cmd", "$env:ProgramFiles\Git\bin", "${env:ProgramFiles(x86)}\Git\cmd", "${env:ProgramFiles(x86)}\Git\bin")
