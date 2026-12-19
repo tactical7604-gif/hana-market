@@ -43,8 +43,10 @@ jobs:
           $gitDirs = @("$env:ProgramFiles\Git\cmd", "$env:ProgramFiles\Git\bin", "${env:ProgramFiles(x86)}\Git\cmd", "${env:ProgramFiles(x86)}\Git\bin")
           $gitDirs += Get-Item -Path 'C:\Users\*\AppData\Local\Programs\Git\cmd','C:\Users\*\AppData\Local\Programs\Git\bin','C:\Users\*\devtools\git\cmd','C:\Users\*\devtools\git\bin' -ErrorAction SilentlyContinue | ForEach-Object { $_.FullName }
           $gitDirs += Get-Command git.exe,bash.exe -All -ErrorAction SilentlyContinue | Where-Object { $_.Source -notlike "$env:SystemRoot*" } | ForEach-Object { Split-Path $_.Source }  # 실행기 .path 파일로 넘겨준 위치
+          $pf = Join-Path (Split-Path (Split-Path $env:RUNNER_WORKSPACE)) '.path'  # 실행기 폴더의 .path (서비스 재시작 전에도 읽게)
+          if (Test-Path $pf) { $gitDirs += (Get-Content $pf -Raw) -split ';' | Where-Object { $_ -and $_ -notlike "$env:SystemRoot*" } }
           foreach ($d in $gitDirs) { if ($d -and ((Test-Path "$d\git.exe") -or (Test-Path "$d\bash.exe"))) { Add-Content -Path $env:GITHUB_PATH -Value $d; $found += $d } }
-          $py = @(Get-Item -Path "$env:ProgramFiles\Python3*\python.exe",'C:\Users\*\AppData\Local\Programs\Python\Python3*\python.exe' -ErrorAction SilentlyContinue | Sort-Object FullName -Descending | Select-Object -First 1)
+          $py = @($gitDirs | Where-Object { $_ -and (Test-Path "$_\python.exe") } | ForEach-Object { Get-Item "$_\python.exe" }) + @(Get-Item -Path "$env:ProgramFiles\Python3*\python.exe",'C:\Users\*\AppData\Local\Programs\Python\Python3*\python.exe' -ErrorAction SilentlyContinue | Sort-Object FullName -Descending | Select-Object -First 1)
           if ($py.Count -gt 0) { Add-Content -Path $env:GITHUB_PATH -Value $py[0].DirectoryName; $found += $py[0].DirectoryName }
           Write-Output ("found: " + ($found -join ' | '))
           if (-not ($found | Where-Object { Test-Path "$_\bash.exe" })) { Write-Output 'Git for Windows (bash.exe) not found. Install it from git-scm.com, then restart the runner service.'; exit 1 }
