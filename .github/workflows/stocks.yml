@@ -19,14 +19,29 @@ permissions:
 concurrency:
   group: stocks
   cancel-in-progress: false
+# 시세(공공데이터포털)는 깃허브 해외 서버에서 연결이 자주 막혀서(12/16~) 상경이 컴퓨터(국내, self-hosted 실행기)에서 받아요.
+# 공시만 받는 저녁 실행은 해외 서버에서도 잘 돼서 그대로 깃허브 서버에서 돌려요.
+# 컴퓨터가 꺼져 있으면 작업이 줄을 서서 기다리다가, 켜지면 그때 돌아요(24시간 넘으면 취소).
 jobs:
   fetch:
-    runs-on: ubuntu-latest
+    runs-on: ${{ (github.event.schedule == '40 9 * * 1-5' || github.event.inputs.mode == 'dart') && 'ubuntu-latest' || 'self-hosted' }}
     timeout-minutes: 25
+    defaults:
+      run:
+        shell: bash
+    env:
+      PYTHONUTF8: '1'          # 윈도우 컴퓨터에서도 한글·이모지 로그가 깨지지 않게
+      PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@v5
+      - name: 파이썬 찾기
+        run: |
+          for c in python3 python py; do
+            if "$c" -c 'import sys; assert sys.version_info >= (3, 9)' 2>/dev/null; then echo "PY=$c" >> "$GITHUB_ENV"; "$c" --version; exit 0; fi
+          done
+          echo "파이썬 3.9 이상이 없어요. 컴퓨터에 파이썬을 깔아 주세요."; exit 1
       - name: 받기 스크립트 검사 (가짜 응답, 1초)
-        run: python3 tools/stocks/test_fetch.py
+        run: $PY tools/stocks/test_fetch.py
       - name: 공식 데이터 받기
         env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
@@ -35,11 +50,10 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
           MODE: ${{ github.event.inputs.mode }}
         run: |
-          python3 --version
           if [ "$SCHEDULE" = "40 9 * * 1-5" ] || [ "$MODE" = "dart" ]; then
-            python3 tools/stocks/fetch.py --dart-only
+            $PY tools/stocks/fetch.py --dart-only
           else
-            python3 tools/stocks/fetch.py
+            $PY tools/stocks/fetch.py
           fi
       - name: 바뀐 게 있으면 올리기
         run: |
@@ -48,7 +62,8 @@ jobs:
           if git diff --cached --quiet; then echo "바뀐 파일이 없어요"; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -q -m "data: 종목 시세·회사 정보 갱신 ($(TZ=Asia/Seoul date '+%m/%d %H:%M'))"
+          STAMP=$($PY -c "import datetime as d; print(d.datetime.now(d.timezone(d.timedelta(hours=9))).strftime('%m/%d %H:%M'))")
+          git commit -q -m "data: 종목 시세·회사 정보 갱신 ($STAMP)"
           for i in 1 2 3; do
             git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
             sleep $((i * 10))
