@@ -33,6 +33,21 @@ jobs:
       PYTHONUTF8: '1'          # 윈도우 컴퓨터에서도 한글·이모지 로그가 깨지지 않게
       PYTHONIOENCODING: utf-8
     steps:
+      # 윈도우 실행기는 서비스 계정으로 돌아서 Git·파이썬이 PATH에 안 잡힐 수 있어요. 흔한 설치 위치를 찾아 붙여요.
+      # (윈도우 PowerShell 5가 한글을 깨뜨릴 수 있어서 이 단계 로그만 영어로 써요.)
+      - name: Git·파이썬 위치 찾기 (윈도우)
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          $found = @()
+          $gitDirs = @("$env:ProgramFiles\Git\cmd", "$env:ProgramFiles\Git\bin", "${env:ProgramFiles(x86)}\Git\cmd", "${env:ProgramFiles(x86)}\Git\bin")
+          $gitDirs += Get-Item -Path 'C:\Users\*\AppData\Local\Programs\Git\cmd','C:\Users\*\AppData\Local\Programs\Git\bin' -ErrorAction SilentlyContinue | ForEach-Object { $_.FullName }
+          foreach ($d in $gitDirs) { if ($d -and ((Test-Path "$d\git.exe") -or (Test-Path "$d\bash.exe"))) { Add-Content -Path $env:GITHUB_PATH -Value $d; $found += $d } }
+          $py = @(Get-Item -Path "$env:ProgramFiles\Python3*\python.exe",'C:\Users\*\AppData\Local\Programs\Python\Python3*\python.exe' -ErrorAction SilentlyContinue | Sort-Object FullName -Descending | Select-Object -First 1)
+          if ($py.Count -gt 0) { Add-Content -Path $env:GITHUB_PATH -Value $py[0].DirectoryName; $found += $py[0].DirectoryName }
+          Write-Output ("found: " + ($found -join ' | '))
+          if (-not ($found | Where-Object { Test-Path "$_\bash.exe" })) { Write-Output 'Git for Windows (bash.exe) not found. Install it from git-scm.com, then restart the runner service.'; exit 1 }
+          if ($py.Count -eq 0 -and -not (Get-Command py -ErrorAction SilentlyContinue)) { Write-Output 'Python not found. Install it from python.org for all users, then restart the runner service.'; exit 1 }
       - uses: actions/checkout@v5
       - name: 파이썬 찾기
         run: |
