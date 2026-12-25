@@ -1,49 +1,45 @@
 {
  "v": 1,
- "updated": "2026-12-24T06:10:00+09:00",
+ "updated": "2026-12-25T06:10:00+09:00",
  "remote": "https://raw.githubusercontent.com/tactical7604-gif/hana-market/main/market.json",
  "asof": {
-  "kr": "2026-12-23",
-  "us": "2026-12-23"
+  "kr": "2026-12-24",
+  "us": "2026-12-24"
  },
- "asofLabel": "코스피·코스닥 12/23(수) · 미국 12/23(수) 마감",
- "headline": "코스피 0.97% 반등 5,223, 기관 1조 매수…밤엔 나스닥 1.1% 상승",
+ "asofLabel": "코스피·코스닥 12/24(목) · 미국 12/24(목) 조기 마감",
+ "headline": "코스피 0.44% 올라 5,246, 기관 1조 5,442억 매수…밤엔 나스닥 0.63% 상승, 오늘은 휴장",
  "ticker": [
   {
    "id": "kospi",
    "name": "코스피",
-   "value": 5223.44,
-   "chg": 50.03,
-   "pct": 0.97,
+   "value": 5246.43,
+   "chg": 22.99,
+   "pct": 0.44,
    "spark": "kospi"
   },
   {
    "id": "kosdaq",
    "name": "코스닥",
-   "value": 740.53,
-   "chg": -3.74,
-   "pct": -0.5,
+   "value": 737.23,
+   "chg": -3.3,
+   "pct": -0.45,
    "spark": "kosdaq"
   },
   {
    "id": "nasdaq",
    "name": "나스닥",
-   "value": 25028.96,
-   "chg": 282.98,
-   "pct": 1.14,
+   "value": 25187.15,
+   "chg": 158.19,
+   "pct": 0.63,
    "spark": "nasdaq"
   },
   {
    "id": "sp500",
    "name": "S&P 500",
-   "value": 7378.44,
-   "chg": 60.37,
-   "pct": 0.83,
+   "value": 7430.93,
+   "chg": 52.49,
+   "pct": 0.71,
    "series": [
-    [
-     "2026-12-03",
-     7406.34
-    ],
     [
      "2026-12-04",
      7297.07
@@ -99,20 +95,20 @@
     [
      "2026-12-23",
      7378.44
+    ],
+    [
+     "2026-12-24",
+     7430.93
     ]
    ]
   },
   {
    "id": "dow",
    "name": "다우",
-   "value": 50106.46,
-   "chg": 325.23,
-   "pct": 0.65,
+   "value": 50539.15,
+   "chg": 432.69,
+   "pct": 0.86,
    "series": [
-    [
-     "2026-12-03",
-     51156.46
-    ],
     [
      "2026-12-04",
      50760.8
@@ -168,69 +164,69 @@
     [
      "2026-12-23",
      50106.46
+    ],
+    [
+     "2026-12-24",
+     50539.15
     ]
    ]
   },
   {
    "id": "nikkei",
    "name": "닛케이225",
-   "value": 60196.63,
-   "chg": -816.97,
-   "pct": -1.34
+   "value": 60615.39,
+   "chg": 418.76,
+   "pct": 0.7
   },
   {
    "id": "taiex",
    "name": "대만 가권",
-   "value": 37271.13,
-   "chg": -1396.36,
-   "pct": -3.61
+   "value": 38040.02,
+   "chg": 768.89,
+   "pct": 2.06
   },
   {
    "id": "usdkrw",
    "name": "원/달러",
-   "value": 1338.9,
-   "chg": -0.4,
-   "pct": -0.03,
+   "value": 1335.4,
+   "chg": -3.5,
+   "pct": -0.26,
    "unit": "원",
    "d": 1
   },
   {
    "id": "vix",
    "name": "VIX 공포지수",
-   "value": 17.0,
-   "chg": -0.35,
-   "pct": -2.02
+   "value": 14.82,
+   "chg": -0.86,
+   "pct": -5.5
   },
   {
    "id": "us10y",
    "name": "미 국채 10년",
    "value": 5.03,
-   "chg": 0.02,
+   "chg": 0.0,
    "unit": "%",
    "bp": true
   },
   {
    "id": "wti",
    "name": "WTI 유가",
-   "value": 81.5,
-   "chg": -2.84,
-   "pct": -3.37,
+   "value": 80.63,
+   "chg": -0.87,
+   "pct": -1.07,
    "unit": "$"
   }
  ],
  "markets": {
   "kospi": {
    "name": "코스피",
-   "session": "12/23(수)",
+   "session": "12/24(목)",
    "cur": "원",
-   "value": 5223.44,
-   "chg": 50.03,
-   "pct": 0.97,
+   "value": 5246.43,
+   "chg": 22.99,
+   "pct": 0.44,
    "series": [
-    [
-     "2026-11-11",
-     5375.36
-    ],
     [
      "2026-11-12",
      5342.73
@@ -350,123 +346,120 @@
     [
      "2026-12-23",
      5223.44
+    ],
+    [
+     "2026-12-24",
+     5246.43
     ]
    ],
    "notes": [
     {
-     "d": "2026-12-22",
-     "t": "−2.21%, 하루 만에 5,200선 반납"
+     "d": "2026-12-23",
+     "t": "+0.97%, 5,200선 회복"
     },
     {
-     "d": "2026-12-23",
-     "t": "+0.97%, 장중 5,312.77 찍고 5,200선 회복"
+     "d": "2026-12-24",
+     "t": "+0.44%, 장중 5,297.60 찍고 이틀째 상승"
     }
    ],
-   "summary": "0.97% 오른 5,223.44로 마감해 하루 만에 5,200선을 되찾았어요. 기관이 약 9,596억 원을 샀고, 외국인은 보합권에서 14거래일 만에 순매수로 돌아섰다는 보도가 나왔어요. 삼성전자는 1.06% 올랐고 SK하이닉스는 0.42% 내렸어요. 두산에너빌리티가 7.71% 급등했어요.",
+   "summary": "0.44% 오른 5,246.43으로 마감해 이틀째 올랐어요. 기관이 약 1조 5,442억 원을 샀고 개인과 외국인은 각각 약 1조 1,824억·4,070억 원을 팔았어요. 삼성전자는 1.60% 올랐고 SK하이닉스는 0.08% 올랐어요. 현대차·LG전자 등 로봇 기대주가 강했고 고려아연은 8.32% 내렸어요.",
    "chips": [
-    "기관 약 9,596억 매수",
-    "삼성전자 +1.06%",
-    "두산에너빌리티 +7.71%",
-    "장중 5,312.77"
+    "기관 약 1조 5,442억 매수",
+    "삼성전자 +1.60%",
+    "현대차 +3.16%",
+    "고려아연 −8.32%"
    ],
-   "listNote": "종가 기준 등락률이에요(연합뉴스·한국경제·머니투데이). 크게 오른·내린 종목 중 두 곳에서 확인된 것만 넣었어요.",
+   "listNote": "종가 기준 등락률이에요(한국경제·머니투데이). 크게 오른·내린 종목 중 두 곳에서 확인된 것만 넣었어요.",
    "up": [
     {
-     "name": "두산에너빌리티",
-     "code": "034020",
-     "pct": 7.71,
-     "price": 55900,
+     "name": "현대차",
+     "code": "005380",
+     "pct": 3.16,
+     "price": 326500,
      "why": [
-      "원전·에너지 회사로 7.71% 오른 5만 5,900원에 마감했어요.",
-      "전 거래일보다 약 4,000원 올랐어요.",
-      "원전·방산주가 강했던 날이었어요."
+      "자동차 회사로 3.16% 오른 32만 6,500원에 마감했어요.",
+      "CES 2027에서 휴머노이드 로봇 아틀라스 공개 기대가 붙었어요.",
+      "현대모비스·기아도 함께 올랐어요."
      ]
     },
     {
-     "name": "기아",
-     "code": "000270",
-     "pct": 2.71,
-     "price": 109900,
+     "name": "LG전자",
+     "code": "066570",
+     "pct": 5.52,
      "why": [
-      "자동차 회사로 2.71% 오른 10만 9,900원에 마감했어요.",
-      "전 거래일(10만 7천 원)보다 2,900원 올랐어요.",
-      "자동차주가 사흘째 강했어요."
+      "가전·전자 회사로 5.52% 올랐어요.",
+      "휴머노이드 로봇 공개 기대가 배경으로 꼽혔어요.",
+      "LG이노텍도 7.42% 올랐어요."
      ]
     }
    ],
    "big": [
     {
      "name": "삼성전자",
-     "price": 180800,
-     "pct": 1.06,
+     "price": 183700,
+     "pct": 1.6,
      "code": "005930"
     },
     {
      "name": "SK하이닉스",
-     "price": 1177000,
-     "pct": -0.42,
+     "price": 1178000,
+     "pct": 0.08,
      "code": "000660"
     }
    ],
    "down": [
     {
-     "name": "삼성SDI",
-     "code": "006400",
-     "pct": -2.15,
+     "name": "고려아연",
+     "code": "010130",
+     "pct": -8.32,
+     "price": 981000,
      "why": [
-      "배터리 회사로 2.15% 내렸어요.",
-      "전날 6.17% 내린 데 이어 이틀째 약했어요.",
-      "반도체·배터리 대형주가 엇갈렸어요."
+      "금속 회사로 8.32% 내린 98만 1천 원에 마감했어요.",
+      "미·중 무역휴전 연장에 희토류·금속주에서 매물이 나왔어요.",
+      "전날 오른 폭을 하루 만에 대부분 반납했어요."
      ]
     },
     {
-     "name": "삼성전기",
-     "code": "009150",
-     "pct": -1.48,
+     "name": "LG에너지솔루션",
+     "code": "373220",
+     "pct": -3.15,
+     "price": 338500,
      "why": [
-      "전자부품 회사로 1.48% 내렸어요.",
-      "전날 5.70% 내린 뒤에도 약세가 이어졌어요.",
-      "외국인이 많이 판 종목 중 하나였어요."
+      "배터리 회사로 3.15% 내린 33만 8,500원에 마감했어요.",
+      "2차전지주가 약했던 날이었어요.",
+      "코스피가 올랐는데도 대형주 중 하락폭이 컸어요."
      ]
     }
    ],
-   "downNote": "SK하이닉스는 장중 3% 가까이 올랐다가 0.42% 내린 117만 7천 원에 마감했어요(전자신문).",
+   "downNote": "희토류·금속주가 일제히 내렸어요. LS에코에너지 −12.45%, 유니온 −18.17%였어요.",
    "sources": [
     [
-     "연합뉴스 · 코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
-     "https://www.yna.co.kr/view/AKR20261223132500008"
+     "한국경제 · 코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
+     "https://markets.hankyung.com/stock/277810"
     ],
     [
-     "한국경제 · 기관 순매수에 코스피 5200 회복…희토류·건설·보안주 훈풍",
-     "https://www.hankyung.com/article/202612238391i"
+     "머니투데이 · 크리스마스 앞둔 亞 증시…미·중 무역휴전 연장에 일제히↑",
+     "https://www.mt.co.kr/world/2026/12/24/2026122416562277586"
     ],
     [
-     "머니투데이 · 외국인 14거래일 만에 사자…코스피 5220선 반등",
-     "https://www.mt.co.kr/stock/2026/12/23/2026122315153665628"
+     "연합뉴스 · 원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
+     "https://www.yna.co.kr/amp/view/AKR20261224128000002"
     ],
     [
-     "전자신문 · 코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
-     "https://www.etnews.com/20261223000460?m=1"
-    ],
-    [
-     "비즈니스코리아 · 기관 1조원대 매수에 코스피 5,220선 반등…코스닥은 740선 후퇴",
-     "https://www.businesskorea.co.kr/news/articleView.html?idxno=284564"
+     "뉴스핌(twig24) · 코스닥, 상승 출발 뒤 약세 마감",
+     "https://www.twig24.com/news/2026/12/24/20261224500211"
     ]
    ],
-   "upNote": "삼성바이오로직스(+2.49%, 144만 원)와 삼성전자(+1.06%, 18만 800원)도 올랐어요(머니투데이)."
+   "upNote": "비에이치가 22.76% 급등했고 현대오토에버는 9.17% 올랐어요."
   },
   "kosdaq": {
    "name": "코스닥",
-   "session": "12/23(수)",
+   "session": "12/24(목)",
    "cur": "원",
-   "value": 740.53,
-   "chg": -3.74,
-   "pct": -0.5,
+   "value": 737.23,
+   "chg": -3.3,
+   "pct": -0.45,
    "series": [
-    [
-     "2026-11-11",
-     705.1
-    ],
     [
      "2026-11-12",
      696.53
@@ -586,115 +579,122 @@
     [
      "2026-12-23",
      740.53
+    ],
+    [
+     "2026-12-24",
+     737.23
     ]
    ],
    "notes": [
     {
-     "d": "2026-12-22",
-     "t": "−1.97%, 나흘 만에 하락"
-    },
-    {
      "d": "2026-12-23",
      "t": "−0.50%, 이틀째 하락"
+    },
+    {
+     "d": "2026-12-24",
+     "t": "−0.45%, 사흘째 하락"
     }
    ],
-   "summary": "0.50% 내린 740.53으로 마감해 이틀째 내렸어요. 개인이 약 1,293억 원을 샀고 외국인과 기관은 각각 약 863억·533억 원을 팔았어요. 안랩은 3.65% 올랐고 알테오젠은 0.11% 내렸어요. 반도체 장비주가 약했어요.",
+   "summary": "0.45% 내린 737.23으로 마감해 사흘째 내렸어요. 개인이 약 590억 원, 외국인이 약 340억 원을 샀고 기관은 약 510억 원을 팔았어요. 레인보우로보틱스는 2.10% 올랐고 알테오젠은 2.22% 내렸어요.",
    "chips": [
-    "이틀째 하락",
-    "개인 약 1,293억 매수",
-    "안랩 +3.65%",
-    "알테오젠 −0.11%"
+    "사흘째 하락",
+    "개인 약 590억 매수",
+    "레인보우로보틱스 +2.10%",
+    "알테오젠 −2.22%"
    ],
-   "listNote": "종가 기준이에요(연합뉴스·머니투데이). 집계 시점에 따라 종목 가격이 조금 다를 수 있어요.",
+   "listNote": "종가 기준이에요(한국경제·뉴스핌). 집계 시점에 따라 수급 숫자가 조금 다를 수 있어요.",
    "up": [
-    {
-     "name": "안랩",
-     "code": "053800",
-     "pct": 3.65,
-     "price": 355000,
-     "why": [
-      "보안 회사로 3.65% 오른 35만 5천 원에 마감했어요.",
-      "전 거래일(34만 2,500원)보다 1만 2,500원 올랐어요.",
-      "보안주가 강했던 흐름이 이어졌어요."
-     ]
-    },
     {
      "name": "레인보우로보틱스",
      "code": "277810",
-     "pct": 0.57,
-     "price": 525000,
+     "pct": 2.1,
+     "price": 536000,
      "why": [
-      "로봇 회사로 0.57% 오른 52만 5천 원에 마감했어요.",
-      "전 거래일(52만 2천 원)보다 3천 원 올랐어요.",
-      "전날 4.74% 내린 뒤 소폭 반등했어요."
+      "로봇 회사로 2.10% 오른 53만 6천 원에 마감했어요.",
+      "CES 2027 로봇 기대가 코스닥까지 번졌어요.",
+      "로보티즈도 1.92% 올랐어요."
+     ]
+    },
+    {
+     "name": "로보티즈",
+     "code": "108490",
+     "pct": 1.92,
+     "price": 265500,
+     "why": [
+      "로봇 회사로 1.92% 오른 26만 5,500원에 마감했어요.",
+      "로봇주가 강했던 흐름이 이어졌어요.",
+      "코스닥이 내린 날에도 올랐어요."
      ]
     }
    ],
    "big": [
     {
      "name": "레인보우로보틱스",
-     "price": 525000,
-     "pct": 0.57,
+     "price": 536000,
+     "pct": 2.1,
      "code": "277810"
     },
     {
-     "name": "안랩",
-     "price": 355000,
-     "pct": 3.65,
-     "code": "053800"
+     "name": "알테오젠",
+     "price": 176300,
+     "pct": -2.22,
+     "code": "196170"
     }
    ],
    "down": [
     {
      "name": "알테오젠",
      "code": "196170",
-     "pct": -0.11,
-     "price": 180300,
+     "pct": -2.22,
+     "price": 176300,
      "why": [
-      "바이오 회사로 0.11% 내린 18만 300원에 마감했어요.",
-      "전 거래일(18만 500원)보다 200원 내렸어요.",
-      "코스닥 대형주가 보합권이었어요."
+      "바이오 회사로 2.22% 내린 17만 6,300원에 마감했어요.",
+      "전 거래일(18만 300원)보다 4천 원 내렸어요.",
+      "코스닥 대형주가 대체로 약했어요."
+     ]
+    },
+    {
+     "name": "에코프로",
+     "code": "086520",
+     "pct": -2.85,
+     "price": 68200,
+     "why": [
+      "2차전지 회사로 2.85% 내린 6만 8,200원에 마감했어요.",
+      "에코프로비엠도 1.26% 내렸어요.",
+      "배터리주가 약했던 날이었어요."
      ]
     }
    ],
-   "downNote": "반도체 장비주가 약해 코스닥이 이틀째 내렸어요.",
+   "downNote": "장 초반 1% 넘게 올랐다가 상승분을 반납하고 하락으로 마감했어요.",
    "sources": [
     [
-     "연합뉴스 · 코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
-     "https://www.yna.co.kr/view/AKR20261223132500008"
+     "한국경제 · 코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
+     "https://markets.hankyung.com/stock/277810"
     ],
     [
-     "한국경제 · 기관 순매수에 코스피 5200 회복…희토류·건설·보안주 훈풍",
-     "https://www.hankyung.com/article/202612238391i"
+     "머니투데이 · 크리스마스 앞둔 亞 증시…미·중 무역휴전 연장에 일제히↑",
+     "https://www.mt.co.kr/world/2026/12/24/2026122416562277586"
     ],
     [
-     "머니투데이 · 외국인 14거래일 만에 사자…코스피 5220선 반등",
-     "https://www.mt.co.kr/stock/2026/12/23/2026122315153665628"
+     "연합뉴스 · 원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
+     "https://www.yna.co.kr/amp/view/AKR20261224128000002"
     ],
     [
-     "전자신문 · 코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
-     "https://www.etnews.com/20261223000460?m=1"
-    ],
-    [
-     "비즈니스코리아 · 기관 1조원대 매수에 코스피 5,220선 반등…코스닥은 740선 후퇴",
-     "https://www.businesskorea.co.kr/news/articleView.html?idxno=284564"
+     "뉴스핌(twig24) · 코스닥, 상승 출발 뒤 약세 마감",
+     "https://www.twig24.com/news/2026/12/24/20261224500211"
     ]
    ],
-   "upNote": "보안주가 강했고 코스닥은 코스피와 달리 내렸어요."
+   "upNote": "로봇주는 올랐지만 코스닥 전체는 사흘째 내렸어요."
   },
   "nasdaq": {
    "name": "나스닥",
-   "session": "12/23(수)",
-   "sessionNote": "한국시간 12/24(목) 새벽 6시 마감",
+   "session": "12/24(목)",
+   "sessionNote": "한국시간 12/25(금) 새벽 3시 조기 마감",
    "cur": "$",
-   "value": 25028.96,
-   "chg": 282.98,
-   "pct": 1.14,
+   "value": 25187.15,
+   "chg": 158.19,
+   "pct": 0.63,
    "series": [
-    [
-     "2026-11-10",
-     25065.87
-    ],
     [
      "2026-11-11",
      25466.19
@@ -814,175 +814,179 @@
     [
      "2026-12-23",
      25028.96
+    ],
+    [
+     "2026-12-24",
+     25187.15
     ]
    ],
    "notes": [
     {
-     "d": "2026-12-22",
-     "t": "−1.08%, 반도체 급락에 닷새 만에 하락"
+     "d": "2026-12-23",
+     "t": "+1.14%, 25,000선 회복"
     },
     {
-     "d": "2026-12-23",
-     "t": "+1.14%, 엔비디아 반등에 25,000선 회복"
+     "d": "2026-12-24",
+     "t": "+0.63%, 조기 마감에도 상승"
     }
    ],
-   "summary": "수요일 미국 장은 다우 +0.65%(50,106.46), S&P500 +0.83%(7,378.44), 나스닥 +1.14%(25,028.96)로 마감했어요. 11월 PCE 물가가 전년 +3.8%, 근원 +3.4%로 높게 나왔지만 엔비디아 반등에 기술주가 올랐어요. 유가는 약 3% 내렸어요. 오늘은 크리스마스이브 조기 마감이에요.",
+   "summary": "목요일 미국 장은 크리스마스이브 조기 마감에서 다우 +0.86%(50,539.15), S&P500 +0.71%(7,430.93), 나스닥 +0.63%(25,187.15)로 마감했어요. 미·중 무역휴전이 6개월 연장된 가운데 대형 기술주가 올랐어요. 오늘(금요일)은 크리스마스 휴장이에요.",
    "chips": [
-    "나스닥 +1.14%",
-    "엔비디아 +4.36%",
-    "근원 PCE +3.4%",
-    "오늘 조기 마감"
+    "나스닥 +0.63%",
+    "마이크로소프트 +1.40%",
+    "미·중 휴전 6개월 연장",
+    "오늘 휴장"
    ],
    "listNote": "종목 등락률은 마감값 기준이에요. 매체마다 조금 달라요.",
    "up": [
     {
-     "name": "엔비디아",
-     "code": "NVDA",
-     "pct": 4.36,
+     "name": "마이크로소프트",
+     "code": "MSFT",
+     "pct": 1.4,
      "why": [
-      "AI 반도체 회사로 4.36% 오른 140.81달러에 마감했어요.",
-      "전 거래일(134.93달러)보다 5.88달러 올랐어요.",
-      "전날 신용등급 강등 급락을 일부 되돌렸어요."
+      "소프트웨어 회사로 1.40% 오른 466.63달러에 마감했어요.",
+      "대형 기술주 중 상승폭이 가장 컸어요.",
+      "S&P500 11개 업종이 모두 올랐어요."
      ]
     },
     {
-     "name": "마이크로소프트",
-     "code": "MSFT",
-     "pct": 0.28,
+     "name": "엔비디아",
+     "code": "NVDA",
+     "pct": 0.72,
      "why": [
-      "소프트웨어 회사로 0.28% 오른 460.21달러에 마감했어요.",
-      "전 거래일(458.91달러)보다 1.30달러 올랐어요.",
-      "대형 기술주가 대체로 올랐어요."
+      "AI 반도체 회사로 0.72% 오른 141.83달러에 마감했어요.",
+      "전날 4.36% 급등 뒤에도 올랐어요.",
+      "반도체 수출 규제 법안 서명 소식에 상승폭은 줄었어요."
      ]
     }
    ],
    "big": [
     {
-     "name": "엔비디아",
-     "pct": 4.36,
-     "code": "NVDA"
+     "name": "마이크로소프트",
+     "pct": 1.4,
+     "code": "MSFT"
     },
     {
-     "name": "마이크로소프트",
-     "pct": 0.28,
-     "code": "MSFT"
+     "name": "엔비디아",
+     "pct": 0.72,
+     "code": "NVDA"
     }
    ],
    "down": [
     {
-     "name": "엑손모빌",
-     "code": "XOM",
-     "pct": -0.96,
+     "name": "테슬라",
+     "code": "TSLA",
+     "pct": -0.13,
      "why": [
-      "에너지 회사로 약 1% 내렸어요.",
-      "전날 유가 상승에 올랐던 흐름이 쉬었어요.",
-      "유가가 약 3% 내렸어요."
+      "전기차 회사로 0.13% 내린 393.52달러에 마감했어요.",
+      "대형 기술주 중 유일하게 내렸어요.",
+      "하락폭은 작았어요."
      ]
     }
    ],
-   "downNote": "유가가 내리며 에너지주가 약했어요. 종목 등락률은 근사값이에요.",
+   "downNote": "필라델피아 반도체지수는 약 0.9% 내렸어요. 종목 등락률은 근사값이에요.",
    "sources": [
     [
-     "Barron's · A Very Weird Rally Brings the S&P to its Highest Close in Nearly 3 Weeks",
-     "https://www.barrons.com/livecoverage/stock-market-news-today-122326/card/a-very-weird-rally-brings-the-s-p-to-its-highest-close-in-nearly-3-weeks-DtvDNWOddRR24rO5mVPr"
+     "Reuters · Wall Street ends higher on Christmas Eve on trade optimism",
+     "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
     ],
     [
-     "FinancePulse · US Indices Close Higher on 2026-12-23",
-     "https://financepulse.news/us-indices-close-higher-on-2026-12-23-all-three-higher-over-20-sessions-2026-12-23/"
+     "WSJ · U.S. Stocks Climb as Santa Rally Window Opens",
+     "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde"
     ],
     [
-     "Bloomberg via Swissinfo · US Stocks Extend Gains With Tech Shares Leading",
-     "https://www.swissinfo.ch/eng/us-stocks-extend-gains-with-tech-shares-leading:-markets-wrap/92586361"
+     "InvestingLive · US stocks close early on Christmas Eve",
+     "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
     ],
     [
-     "Reuters via SRN · Wall St edges up as healthcare, tech offset megacap weakness",
-     "https://srnnews.com/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+     "Bloomberg via Swissinfo · US Stocks Close Higher as Tech Recovery Rolls On",
+     "https://www.swissinfo.ch/eng/us-stocks-close-higher-as-tech-recovery-rolls-on:-markets-wrap/92591270"
     ]
    ],
-   "upNote": "반도체주가 전날 급락 뒤 반등했어요."
+   "upNote": "알파벳 +1.21%, 애플 +0.95%, 메타 +0.91%로 대형주가 올랐어요."
   }
  },
  "mustKnow": {
-  "oneLine": "수요일 코스피는 기관 매수에 0.97% 오른 5,223으로 마감했어요. 밤사이 미국은 나스닥이 1.14% 올랐어요.",
+  "oneLine": "목요일 코스피는 기관 매수에 0.44% 오른 5,246으로 마감했어요. 밤사이 미국은 나스닥이 0.63% 올랐고, 오늘은 한국·미국 모두 크리스마스 휴장이에요.",
   "cards": [
    {
     "icon": "📈",
     "tag": "지수",
-    "title": "코스피 +0.97%, 5,223",
+    "title": "코스피 +0.44%, 5,246",
     "facts": [
-     "코스피가 0.97% 오른 5,223.44로 마감했어요. 장중 5,312.77까지 올랐어요.",
-     "코스닥은 0.50% 내린 740.53으로 이틀째 내렸어요."
+     "코스피가 0.44% 오른 5,246.43으로 마감했어요. 장중 5,297.60까지 올랐어요.",
+     "코스닥은 0.45% 내린 737.23으로 사흘째 내렸어요."
     ],
-    "mine": "전날 내준 5,200선을 하루 만에 되찾았어요.",
-    "easy": "우리 주식이 다시 올랐어요."
+    "mine": "이틀째 올랐지만 아침 상승폭은 많이 줄었어요.",
+    "easy": "우리 주식이 조금 더 올랐어요."
    },
    {
     "icon": "🏦",
     "tag": "수급",
-    "title": "기관 약 9,596억 매수",
+    "title": "기관 약 1조 5,442억 매수",
     "facts": [
-     "기관이 코스피에서 약 9,596억 원을 샀어요.",
-     "개인은 약 9,839억 원을 팔았고 외국인은 보합권이었어요."
+     "기관이 코스피에서 약 1조 5,442억 원을 샀어요.",
+     "개인과 외국인은 각각 약 1조 1,824억·4,070억 원을 팔았어요."
     ],
-    "mine": "미래대응기금 운용 개시가 기관 매수 배경으로 꼽혔어요.",
-    "easy": "기관이 사서 지수를 올렸어요."
+    "mine": "미래대응기금 운용 개시 뒤 기관 매수가 이어지고 있어요.",
+    "easy": "기관이 사서 지수를 받쳤어요."
    },
    {
-    "icon": "🧠",
-    "tag": "반도체",
-    "title": "삼성전자 +1.06%, SK하이닉스 −0.42%",
+    "icon": "🤖",
+    "tag": "로봇",
+    "title": "현대차 +3.16%, LG전자 +5.52%",
     "facts": [
-     "삼성전자가 1.06% 오른 18만 800원에 마감했어요.",
-     "SK하이닉스는 장중 올랐다가 0.42% 내린 117만 7천 원이었어요."
+     "CES 2027 로봇 공개 기대에 현대차·LG전자가 올랐어요.",
+     "비에이치는 22.76% 급등했어요."
     ],
-    "mine": "대만 가권은 3.61% 급락했어요. 아시아 반도체주는 엇갈렸어요.",
-    "easy": "반도체 두 회사가 엇갈렸어요."
+    "mine": "삼성전자는 1.60%, SK하이닉스는 0.08% 올랐어요.",
+    "easy": "로봇 기대주가 강했어요."
    },
    {
-    "icon": "⚡",
-    "tag": "원전",
-    "title": "두산에너빌리티 +7.71%",
+    "icon": "⛏️",
+    "tag": "희토류",
+    "title": "고려아연 −8.32%",
     "facts": [
-     "두산에너빌리티가 7.71% 오른 5만 5,900원에 마감했어요.",
-     "기아는 2.71%, 삼성바이오로직스는 2.49% 올랐어요."
+     "고려아연이 8.32% 내린 98만 1천 원에 마감했어요.",
+     "미·중 무역휴전 연장에 희토류주가 일제히 내렸어요."
     ],
-    "mine": "원전·자동차·바이오로 돈이 옮겨갔어요.",
-    "easy": "원전·자동차 주식이 강했어요."
+    "mine": "전날 급등했던 종목에서 차익 매물이 나왔어요.",
+    "easy": "희토류 주식이 크게 내렸어요."
    },
    {
     "icon": "📈",
     "tag": "미국",
-    "title": "나스닥 +1.14%, 25,029",
+    "title": "나스닥 +0.63%, 25,187",
     "facts": [
-     "다우 50,106.46(+0.65%), S&P500 7,378.44(+0.83%), 나스닥 25,028.96(+1.14%)로 마감했어요.",
-     "엔비디아가 4.36% 올랐어요."
+     "다우 50,539.15(+0.86%), S&P500 7,430.93(+0.71%), 나스닥 25,187.15(+0.63%)로 조기 마감했어요.",
+     "마이크로소프트가 1.40% 올랐어요."
     ],
-    "mine": "S&P500은 약 3주 만에 가장 높은 종가였어요.",
+    "mine": "S&P500 11개 업종이 모두 올랐어요.",
     "easy": "미국 주식도 올랐어요."
    },
    {
-    "icon": "🛒",
-    "tag": "물가",
-    "title": "근원 PCE +3.4%, 3년래 최고",
+    "icon": "🎄",
+    "tag": "휴장",
+    "title": "오늘 한국·미국 휴장",
     "facts": [
-     "11월 PCE 물가는 전년 +3.8%, 근원은 +3.4%였어요.",
-     "3분기 GDP는 연율 +4.3%로 확인됐어요."
+     "12/25(금) 크리스마스로 한국·미국 증시가 모두 쉬어요.",
+     "원/달러는 3.5원 내린 1,335.4원이에요. 미 국채 10년 금리는 약 5.03%예요."
     ],
-    "mine": "미 국채 10년 금리는 약 5.03%예요. 원/달러는 0.4원 내린 1,338.9원이에요.",
-    "easy": "물가가 높게 나왔지만 주식은 올랐어요."
+    "mine": "다음 거래일은 한국 12/28(월), 미국 12/28(월)이에요.",
+    "easy": "오늘은 주식시장이 쉬어요."
    }
   ],
   "calendar": [
    {
-    "d": "12/24(목)",
-    "t": "미국 증시 조기 마감",
-    "note": "크리스마스이브 · 한국시간 12/25 새벽 3시 마감",
-    "imp": 1
-   },
-   {
     "d": "12/25(금)",
     "t": "크리스마스 휴장",
     "note": "한국·미국 증시 모두 쉬어요",
+    "imp": 1
+   },
+   {
+    "d": "12/28(월)",
+    "t": "한국·미국 개장",
+    "note": "연휴 뒤 첫 거래일",
     "imp": 1
    },
    {
@@ -1001,82 +1005,78 @@
   ],
   "sources": [
    [
-    "연합뉴스 · 코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
-    "https://www.yna.co.kr/view/AKR20261223132500008"
+    "한국경제 · 코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
+    "https://markets.hankyung.com/stock/277810"
    ],
    [
-    "한국경제 · 기관 순매수에 코스피 5200 회복…희토류·건설·보안주 훈풍",
-    "https://www.hankyung.com/article/202612238391i"
+    "머니투데이 · 크리스마스 앞둔 亞 증시…미·중 무역휴전 연장에 일제히↑",
+    "https://www.mt.co.kr/world/2026/12/24/2026122416562277586"
    ],
    [
-    "머니투데이 · 외국인 14거래일 만에 사자…코스피 5220선 반등",
-    "https://www.mt.co.kr/stock/2026/12/23/2026122315153665628"
+    "연합뉴스 · 원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
+    "https://www.yna.co.kr/amp/view/AKR20261224128000002"
    ],
    [
-    "전자신문 · 코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
-    "https://www.etnews.com/20261223000460?m=1"
+    "뉴스핌(twig24) · 코스닥, 상승 출발 뒤 약세 마감",
+    "https://www.twig24.com/news/2026/12/24/20261224500211"
    ],
    [
-    "비즈니스코리아 · 기관 1조원대 매수에 코스피 5,220선 반등…코스닥은 740선 후퇴",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284564"
+    "Reuters · Wall Street ends higher on Christmas Eve on trade optimism",
+    "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
    ],
    [
-    "Barron's · A Very Weird Rally Brings the S&P to its Highest Close in Nearly 3 Weeks",
-    "https://www.barrons.com/livecoverage/stock-market-news-today-122326/card/a-very-weird-rally-brings-the-s-p-to-its-highest-close-in-nearly-3-weeks-DtvDNWOddRR24rO5mVPr"
+    "WSJ · U.S. Stocks Climb as Santa Rally Window Opens",
+    "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde"
    ],
    [
-    "FinancePulse · US Indices Close Higher on 2026-12-23",
-    "https://financepulse.news/us-indices-close-higher-on-2026-12-23-all-three-higher-over-20-sessions-2026-12-23/"
+    "InvestingLive · US stocks close early on Christmas Eve",
+    "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
    ],
    [
-    "Bloomberg via Swissinfo · US Stocks Extend Gains With Tech Shares Leading",
-    "https://www.swissinfo.ch/eng/us-stocks-extend-gains-with-tech-shares-leading:-markets-wrap/92586361"
+    "Bloomberg via Swissinfo · US Stocks Close Higher as Tech Recovery Rolls On",
+    "https://www.swissinfo.ch/eng/us-stocks-close-higher-as-tech-recovery-rolls-on:-markets-wrap/92591270"
    ],
    [
-    "Reuters via SRN · Wall St edges up as healthcare, tech offset megacap weakness",
-    "https://srnnews.com/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+    "뉴시스 · 중국 증시 상승 마감…상하이지수 0.14%↑",
+    "https://mobile.newsis.com/view/NISX20261224_0003923488"
    ],
    [
-    "머니투데이 · 美 반도체 규제로 휘청…닛케이 1.34% 하락[Asia마감]",
-    "https://www.mt.co.kr/amp/world/2026/12/23/2026122316235774938"
-   ],
-   [
-    "Yonhap Infomax · Mixed Asian Markets Amid U.S. Semiconductor Export Restrictions",
-    "https://en.infomaxai.com/news/articleView.html?idxno=154490"
+    "뉴시스 · 홍콩 증시, 미중 무역휴전 연장에 상승 마감",
+    "https://mobile.newsis.com/view/NISX20261224_0003923597"
    ]
   ],
   "radar": {
-   "label": "한국 12/23·미국 12/23 마감 · 신호 6개",
+   "label": "한국 12/24·미국 12/24 마감 · 신호 6개",
    "items": [
     {
      "name": "VIX 공포지수",
-     "value": "약 17.0",
+     "value": "약 14.8",
      "lv": 1,
-     "note": "미국 증시 반등에 불안이 조금 가라앉았어요."
+     "note": "미국 증시 상승에 불안이 더 가라앉았어요."
     },
     {
      "name": "미 국채 10년 금리",
      "value": "약 5.03%",
      "lv": 2,
-     "note": "5% 위에 있어요. 근원 PCE가 3.4%로 높게 나왔어요."
+     "note": "5% 위에 머물러 있어요."
     },
     {
      "name": "외국인 수급",
-     "value": "12월 약 −10.85조",
+     "value": "12월 약 −11.25조",
      "lv": 2,
-     "note": "수요일은 보합권이었어요. 집계마다 순매수·순매도가 갈려요."
+     "note": "목요일 다시 약 4,070억 원을 팔았어요."
     },
     {
      "name": "기관 수급",
-     "value": "12/23 +9,596억",
+     "value": "12/24 +1조 5,442억",
      "lv": 1,
-     "note": "기관이 사며 코스피를 5,200선 위로 올렸어요."
+     "note": "기관이 이틀째 크게 사며 코스피를 받쳤어요."
     },
     {
      "name": "원/달러 환율",
-     "value": "1,338.9원",
+     "value": "1,335.4원",
      "lv": 1,
-     "note": "전 거래일보다 0.4원 내렸어요."
+     "note": "전 거래일보다 3.5원 내렸어요."
     },
     {
      "name": "증시 대기자금(예탁금)",
@@ -1085,13 +1085,13 @@
      "note": "11/19 기준, 6월 고점보다 41.6% 적어요. 새 숫자는 아직 확인하지 못했어요."
     }
    ],
-   "take": "기관 매수에 코스피가 반등했고 밤사이 미국도 올랐어요. 다만 근원 PCE 3.4%와 5% 넘는 금리가 부담으로 남아 있어요."
+   "take": "기관 매수에 코스피가 이틀째 올랐고 밤사이 미국도 올랐어요. 다만 외국인은 다시 팔았고 5% 넘는 금리가 부담으로 남아 있어요."
   },
   "watch": [
    {
     "t": "외국인이 돌아올까?",
-    "now": "12/23 보합권 · 12월 약 −10.85조",
-    "why": "13거래일 매도 뒤 멈춘 모습이에요. 집계마다 방향이 갈려요."
+    "now": "12/24 약 −4,070억 · 12월 약 −11.25조",
+    "why": "하루 순매수 뒤 다시 팔았어요."
    },
    {
     "t": "수출통제 법안, 서명될까?",
@@ -1099,8 +1099,8 @@
     "why": "서명 여부에 따라 반도체주가 다시 흔들릴 수 있어요."
    },
    {
-    "t": "코스피가 5,300선을 지킬까?",
-    "now": "12/23 5,223.44 · 장중 5,312.77",
+    "t": "코스피가 5,300선을 넘을까?",
+    "now": "12/24 5,246.43 · 장중 5,297.60",
     "why": "장중 고점에서 밀려 마감했어요. 연휴 거래가 얇아요."
    },
    {
@@ -1113,8 +1113,8 @@
  "brokers": {
   "kr": {
    "title": "2027년 코스피 전망 (국내 증권사)",
-   "now": 5223.44,
-   "nowLabel": "현재 5,223",
+   "now": 5246.43,
+   "nowLabel": "현재 5,246",
    "axis": [
     4000,
     11000
@@ -1193,8 +1193,8 @@
   },
   "us": {
    "title": "2027년 말 S&P 500 목표 (월가)",
-   "now": 7378.44,
-   "nowLabel": "현재 7,378",
+   "now": 7430.93,
+   "nowLabel": "현재 7,431",
    "axis": [
     7000,
     9200
@@ -1308,50 +1308,46 @@
  },
  "newsKR": {
   "tone": 1,
-  "toneLabel": "코스피 +0.97% 반등, 기관 1조 매수",
-  "summary": "코스피가 0.97% 오른 5,223.44로 마감해 5,200선을 되찾았어요. 기관이 약 9,596억 원을 샀고 개인은 약 9,839억 원을 팔았어요. 삼성전자는 1.06% 올랐고 SK하이닉스는 0.42% 내렸어요. 코스닥은 0.50% 내렸어요.",
+  "toneLabel": "코스피 +0.44% 이틀째 상승, 기관 1.5조 매수",
+  "summary": "코스피가 0.44% 오른 5,246.43으로 마감해 이틀째 올랐어요. 기관이 약 1조 5,442억 원을 샀고 개인과 외국인은 함께 팔았어요. 삼성전자는 1.60% 올랐고 SK하이닉스는 0.08% 올랐어요. 코스닥은 0.45% 내렸어요.",
   "points": [
    {
-    "h": "코스피 +0.97%, 5,223",
-    "s": "장중 5,312.77까지 올랐다가 상승폭을 줄였어요."
+    "h": "코스피 +0.44%, 5,246",
+    "s": "장중 5,297.60까지 올랐다가 상승폭을 줄였어요."
    },
    {
-    "h": "코스닥 −0.50%, 741",
-    "s": "이틀째 하락이에요. 외국인과 기관이 함께 팔았어요."
+    "h": "코스닥 −0.45%, 737",
+    "s": "사흘째 하락이에요. 기관이 팔았어요."
    },
    {
-    "h": "기관 약 9,596억 매수",
-    "s": "개인은 약 9,839억 원을 팔았어요."
+    "h": "기관 약 1조 5,442억 매수",
+    "s": "개인은 약 1조 1,824억 원을 팔았어요."
    },
    {
-    "h": "두산에너빌리티 +7.71%",
-    "s": "원전·방산주가 강했어요."
+    "h": "현대차 +3.16%, LG전자 +5.52%",
+    "s": "CES 2027 로봇 기대가 붙었어요."
    },
    {
-    "h": "삼성전자 +1.06%",
-    "s": "SK하이닉스는 0.42% 내리며 엇갈렸어요."
+    "h": "고려아연 −8.32%",
+    "s": "미·중 휴전 연장에 희토류주가 내렸어요."
    }
   ],
   "sources": [
    [
-    "연합뉴스 · 코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
-    "https://www.yna.co.kr/view/AKR20261223132500008"
+    "한국경제 · 코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
+    "https://markets.hankyung.com/stock/277810"
    ],
    [
-    "한국경제 · 기관 순매수에 코스피 5200 회복…희토류·건설·보안주 훈풍",
-    "https://www.hankyung.com/article/202612238391i"
+    "머니투데이 · 크리스마스 앞둔 亞 증시…미·중 무역휴전 연장에 일제히↑",
+    "https://www.mt.co.kr/world/2026/12/24/2026122416562277586"
    ],
    [
-    "머니투데이 · 외국인 14거래일 만에 사자…코스피 5220선 반등",
-    "https://www.mt.co.kr/stock/2026/12/23/2026122315153665628"
+    "연합뉴스 · 원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
+    "https://www.yna.co.kr/amp/view/AKR20261224128000002"
    ],
    [
-    "전자신문 · 코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
-    "https://www.etnews.com/20261223000460?m=1"
-   ],
-   [
-    "비즈니스코리아 · 기관 1조원대 매수에 코스피 5,220선 반등…코스닥은 740선 후퇴",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284564"
+    "뉴스핌(twig24) · 코스닥, 상승 출발 뒤 약세 마감",
+    "https://www.twig24.com/news/2026/12/24/20261224500211"
    ]
   ]
  },
@@ -1360,147 +1356,155 @@
    "flag": "🇺🇸",
    "name": "미국",
    "tone": 1,
-   "toneLabel": "엔비디아 반등에 상승",
-   "idx": "나스닥 25,029 +1.14%",
+   "toneLabel": "조기 마감에도 상승",
+   "idx": "나스닥 25,187 +0.63%",
    "points": [
-    "다우 +0.65%(50,106.46), S&P500 +0.83%(7,378.44), 나스닥 +1.14%(25,028.96)로 마감했어요.",
-    "엔비디아가 4.36% 올랐어요.",
-    "근원 PCE는 전년 +3.4%로 높게 나왔어요."
+    "다우 +0.86%(50,539.15), S&P500 +0.71%(7,430.93), 나스닥 +0.63%(25,187.15)로 마감했어요.",
+    "마이크로소프트가 1.40% 올랐어요.",
+    "오늘은 크리스마스 휴장이에요."
    ]
   },
   {
    "flag": "🇯🇵",
    "name": "일본",
-   "tone": -1,
-   "toneLabel": "반도체 약세 −1.34%",
-   "idx": "닛케이 60,197 −1.34%",
+   "tone": 1,
+   "toneLabel": "휴전 연장에 +0.70%",
+   "idx": "닛케이 60,615 +0.70%",
    "points": [
-    "닛케이가 1.34% 내린 60,196.63으로 마감했어요.",
-    "어드반테스트 등 반도체주가 크게 내렸어요.",
-    "토픽 지수는 0.56% 내렸어요."
+    "닛케이가 0.70% 오른 60,615.39로 마감했어요.",
+    "미·중 무역휴전 연장이 배경으로 꼽혔어요.",
+    "거래는 연휴로 얇았어요."
    ]
   },
   {
    "flag": "🇹🇼",
    "name": "대만",
-   "tone": -1,
-   "toneLabel": "반도체 급락 −3.61%",
-   "idx": "가권 37,271 −3.61%",
+   "tone": 1,
+   "toneLabel": "반도체 반등 +2.06%",
+   "idx": "가권 38,040 +2.06%",
    "points": [
-    "가권이 3.61% 내린 37,271.13으로 마감했어요.",
-    "TSMC가 약 3.7% 내렸어요.",
-    "이틀째 큰 폭으로 내렸어요."
+    "가권이 2.06% 오른 38,040.02로 마감했어요.",
+    "전날 3.61% 급락을 일부 되돌렸어요.",
+    "아시아 증시가 일제히 올랐어요."
    ]
   },
   {
    "flag": "🇨🇳",
    "name": "중국",
-   "tone": 0,
-   "toneLabel": "본토 하락·홍콩 상승",
-   "idx": "상하이 3,579 −0.68%",
+   "tone": 1,
+   "toneLabel": "본토·홍콩 상승",
+   "idx": "상하이 3,584 +0.14%",
    "points": [
-    "상하이종합지수가 0.68% 내린 3,578.63으로 마감했어요.",
-    "홍콩 항셍지수는 1.63% 오른 22,593.49였어요.",
-    "아시아 증시가 엇갈렸어요."
+    "상하이종합지수가 0.14% 오른 3,583.72로 마감했어요.",
+    "홍콩 항셍지수는 0.46% 오른 22,697.41이었어요.",
+    "홍콩은 크리스마스이브 반일 거래였어요."
    ]
   }
  ],
  "globalSources": [
   [
-   "Barron's · A Very Weird Rally Brings the S&P to its Highest Close in Nearly 3 Weeks",
-   "https://www.barrons.com/livecoverage/stock-market-news-today-122326/card/a-very-weird-rally-brings-the-s-p-to-its-highest-close-in-nearly-3-weeks-DtvDNWOddRR24rO5mVPr"
+   "Reuters · Wall Street ends higher on Christmas Eve on trade optimism",
+   "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
   ],
   [
-   "FinancePulse · US Indices Close Higher on 2026-12-23",
-   "https://financepulse.news/us-indices-close-higher-on-2026-12-23-all-three-higher-over-20-sessions-2026-12-23/"
+   "WSJ · U.S. Stocks Climb as Santa Rally Window Opens",
+   "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde"
   ],
   [
-   "Bloomberg via Swissinfo · US Stocks Extend Gains With Tech Shares Leading",
-   "https://www.swissinfo.ch/eng/us-stocks-extend-gains-with-tech-shares-leading:-markets-wrap/92586361"
+   "InvestingLive · US stocks close early on Christmas Eve",
+   "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
   ],
   [
-   "Reuters via SRN · Wall St edges up as healthcare, tech offset megacap weakness",
-   "https://srnnews.com/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+   "Bloomberg via Swissinfo · US Stocks Close Higher as Tech Recovery Rolls On",
+   "https://www.swissinfo.ch/eng/us-stocks-close-higher-as-tech-recovery-rolls-on:-markets-wrap/92591270"
   ],
   [
-   "머니투데이 · 美 반도체 규제로 휘청…닛케이 1.34% 하락[Asia마감]",
-   "https://www.mt.co.kr/amp/world/2026/12/23/2026122316235774938"
+   "머니투데이 · 크리스마스 앞둔 亞 증시…미·중 무역휴전 연장에 일제히↑",
+   "https://www.mt.co.kr/world/2026/12/24/2026122416562277586"
   ],
   [
-   "Yonhap Infomax · Mixed Asian Markets Amid U.S. Semiconductor Export Restrictions",
-   "https://en.infomaxai.com/news/articleView.html?idxno=154490"
+   "연합뉴스 · 원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
+   "https://www.yna.co.kr/amp/view/AKR20261224128000002"
+  ],
+  [
+   "뉴시스 · 중국 증시 상승 마감…상하이지수 0.14%↑",
+   "https://mobile.newsis.com/view/NISX20261224_0003923488"
+  ],
+  [
+   "뉴시스 · 홍콩 증시, 미중 무역휴전 연장에 상승 마감",
+   "https://mobile.newsis.com/view/NISX20261224_0003923597"
   ]
  ],
  "flows": {
   "today": {
-   "label": "12/23 코스피 투자자별 순매수",
+   "label": "12/24 코스피 투자자별 순매수",
    "unit": "억원",
    "rows": [
     [
      "외국인",
-     59
+     -4070
     ],
     [
      "기관",
-     9596
+     15442
     ],
     [
      "개인",
-     -9839
+     -11824
     ]
    ],
-   "note": "장 마감 잠정 집계예요(전자신문·한국거래소). 집계 시점에 따라 외국인 수치는 −30억~+120억으로 갈려 보합권으로 봐요."
+   "note": "장 마감 잠정 집계예요(한국경제·머니투데이). 집계 시점에 따라 조금씩 달라요."
   },
   "todayKQ": {
-   "label": "12/23 코스닥 투자자별 순매수",
+   "label": "12/24 코스닥 투자자별 순매수",
    "unit": "억원",
    "rows": [
     [
      "외국인",
-     -863
+     340
     ],
     [
      "기관",
-     -533
+     -510
     ],
     [
      "개인",
-     1293
+     590
     ]
    ]
   },
   "month": {
-   "label": "12월 누적 코스피 (12/1~23, 17거래일)",
+   "label": "12월 누적 코스피 (12/1~24, 18거래일)",
    "unit": "억원",
    "rows": [
     [
      "외국인",
-     -108474
+     -112544
     ],
     [
      "기관",
-     31975
+     47417
     ],
     [
      "개인",
-     -34567
+     -46391
     ]
    ],
    "notes": [
     "날마다 보도된 값을 더한 계산값이에요. 매체마다 집계가 달라 조금씩 차이가 나요.",
-    "외국인 12월 누적 순매도는 약 10조 8,474억 원이에요.",
-    "기관은 12월 누적 순매수 약 3조 1,975억 원이에요."
+    "외국인 12월 누적 순매도는 약 11조 2,544억 원이에요.",
+    "기관은 12월 누적 순매수 약 4조 7,417억 원이에요."
    ]
   },
   "week": {
-   "label": "12/23 기관이 많이 산 곳",
+   "label": "12/24 기관이 많이 산 곳",
    "groups": [
     {
-     "who": "기관 약 9,596억 매수",
+     "who": "기관 약 1조 5,442억 매수",
      "items": [
       [
        "코스피",
-       9596
+       15442
       ]
      ]
     }
@@ -1508,18 +1512,18 @@
   },
   "stats": [
    {
-    "label": "기관 코스피 12/23",
-    "value": "+9,596억",
-    "sub": "코스피 반등을 이끌었어요"
+    "label": "기관 코스피 12/24",
+    "value": "+1조 5,442억",
+    "sub": "코스피 상승을 이끌었어요"
    },
    {
     "label": "외국인 12월 누적",
-    "value": "약 −10.85조",
-    "sub": "12/1~23 · 계산값"
+    "value": "약 −11.25조",
+    "sub": "12/1~24 · 계산값"
    },
    {
-    "label": "개인 코스피 12/23",
-    "value": "−9,839억",
+    "label": "개인 코스피 12/24",
+    "value": "−1조 1,824억",
     "sub": "기관 매도에 물량을 넘겼어요"
    },
    {
@@ -1529,51 +1533,47 @@
    }
   ],
   "us": [
-   "12/22(화) 반도체 수출통제 법안과 엔비디아 강등에 나스닥 −1.08%, S&P500 −0.42%로 내렸어요.",
    "12/23(수) 근원 PCE +3.4%에도 엔비디아 반등에 나스닥 +1.14%, S&P500 +0.83%로 올랐어요.",
+   "12/24(목) 조기 마감에서 미·중 휴전 연장에 나스닥 +0.63%, S&P500 +0.71%로 올랐어요.",
    "10년 국채 금리는 약 5.03%로 5% 위에 머물렀어요."
   ],
-  "take": "기관이 약 9,596억 원을 사며 코스피를 0.97% 올렸어요. 개인은 약 9,839억 원을 팔았어요.",
+  "take": "기관이 약 1조 5,442억 원을 사며 코스피를 0.44% 올렸어요. 개인과 외국인은 함께 팔았어요.",
   "sources": [
    [
-    "연합뉴스 · 코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
-    "https://www.yna.co.kr/view/AKR20261223132500008"
+    "한국경제 · 코스피, 기관 1.5조원 매수에 상승 마감…코스닥은 하락",
+    "https://markets.hankyung.com/stock/277810"
    ],
    [
-    "한국경제 · 기관 순매수에 코스피 5200 회복…희토류·건설·보안주 훈풍",
-    "https://www.hankyung.com/article/202612238391i"
+    "머니투데이 · 크리스마스 앞둔 亞 증시…미·중 무역휴전 연장에 일제히↑",
+    "https://www.mt.co.kr/world/2026/12/24/2026122416562277586"
    ],
    [
-    "머니투데이 · 외국인 14거래일 만에 사자…코스피 5220선 반등",
-    "https://www.mt.co.kr/stock/2026/12/23/2026122315153665628"
+    "연합뉴스 · 원/달러 환율, 연휴 앞두고 1,330원대 중반 하락",
+    "https://www.yna.co.kr/amp/view/AKR20261224128000002"
    ],
    [
-    "전자신문 · 코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
-    "https://www.etnews.com/20261223000460?m=1"
+    "뉴스핌(twig24) · 코스닥, 상승 출발 뒤 약세 마감",
+    "https://www.twig24.com/news/2026/12/24/20261224500211"
    ],
    [
-    "비즈니스코리아 · 기관 1조원대 매수에 코스피 5,220선 반등…코스닥은 740선 후퇴",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284564"
+    "Reuters · Wall Street ends higher on Christmas Eve on trade optimism",
+    "https://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
    ],
    [
-    "Barron's · A Very Weird Rally Brings the S&P to its Highest Close in Nearly 3 Weeks",
-    "https://www.barrons.com/livecoverage/stock-market-news-today-122326/card/a-very-weird-rally-brings-the-s-p-to-its-highest-close-in-nearly-3-weeks-DtvDNWOddRR24rO5mVPr"
+    "WSJ · U.S. Stocks Climb as Santa Rally Window Opens",
+    "https://www.wsj.com/finance/stocks/u-s-stocks-climb-as-santa-rally-window-opens-1151efde"
    ],
    [
-    "FinancePulse · US Indices Close Higher on 2026-12-23",
-    "https://financepulse.news/us-indices-close-higher-on-2026-12-23-all-three-higher-over-20-sessions-2026-12-23/"
+    "InvestingLive · US stocks close early on Christmas Eve",
+    "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
    ],
    [
-    "Bloomberg via Swissinfo · US Stocks Extend Gains With Tech Shares Leading",
-    "https://www.swissinfo.ch/eng/us-stocks-extend-gains-with-tech-shares-leading:-markets-wrap/92586361"
-   ],
-   [
-    "Reuters via SRN · Wall St edges up as healthcare, tech offset megacap weakness",
-    "https://srnnews.com/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus/"
+    "Bloomberg via Swissinfo · US Stocks Close Higher as Tech Recovery Rolls On",
+    "https://www.swissinfo.ch/eng/us-stocks-close-higher-as-tech-recovery-rolls-on:-markets-wrap/92591270"
    ]
   ]
  },
- "disclaimer": "Muse(구름이)가 뉴스와 증권사 자료를 읽고 정리한 참고용 정보예요. 투자 권유가 아니고, 숫자는 매체마다 조금씩 다를 수 있어요.",
+ "disclaimer": "Muse(구름이)가 뉴스와 증권사 자료를 읽고 정리한 참고용 정보예요. 하루 한 번 바뀌는 차트이고, 투자 권유가 아니에요. 숫자는 매체마다 조금씩 다를 수 있어요.",
  "chain": {
   "intro": "어제 일어난 일이 어디까지 번졌는지 순서대로 따라가 봐요. 숫자는 그날 하루 등락률이에요.",
   "items": [
@@ -2111,6 +2111,72 @@
      }
     ],
     "take": "물가가 높게 나왔지만 전날 급락한 반도체주가 반등하며 지수를 올렸어요."
+   },
+   {
+    "icon": "🤖",
+    "title": "미·중 휴전 연장 → 로봇주 강세 → 코스피 이틀째 상승",
+    "when": "12/24 한국 장",
+    "steps": [
+     {
+      "t": "미·중 무역휴전",
+      "s": "6개월 연장, 2027년 7월 10일까지"
+     },
+     {
+      "t": "현대차",
+      "s": "326,500원",
+      "v": "+3.16%",
+      "dir": 1
+     },
+     {
+      "t": "고려아연",
+      "s": "981,000원",
+      "v": "−8.32%",
+      "dir": -1
+     },
+     {
+      "t": "기관 코스피",
+      "s": "+1조 5,442억",
+      "v": "순매수",
+      "dir": 1
+     },
+     {
+      "t": "코스피",
+      "s": "5,246.43",
+      "v": "+0.44%",
+      "dir": 1
+     }
+    ],
+    "take": "휴전 연장에 로봇·자동차주는 오르고 희토류주는 내리며 돈이 옮겨갔어요."
+   },
+   {
+    "icon": "🎄",
+    "title": "휴전 연장 → 대형 기술주 상승 → 미국 조기 마감 상승",
+    "when": "12/24 미국 장",
+    "steps": [
+     {
+      "t": "미·중 무역휴전",
+      "s": "6개월 연장"
+     },
+     {
+      "t": "마이크로소프트",
+      "s": "466.63달러",
+      "v": "+1.40%",
+      "dir": 1
+     },
+     {
+      "t": "엔비디아",
+      "s": "141.83달러",
+      "v": "+0.72%",
+      "dir": 1
+     },
+     {
+      "t": "나스닥",
+      "s": "25,187.15",
+      "v": "+0.63%",
+      "dir": 1
+     }
+    ],
+    "take": "크리스마스이브 짧은 거래에서도 11개 업종이 모두 올랐어요."
    }
   ],
   "sources": [
