@@ -1,13 +1,13 @@
 {
  "v": 1,
- "updated": "2026-12-31T06:10:00+09:00",
+ "updated": "2027-01-01T06:10:00+09:00",
  "remote": "https://raw.githubusercontent.com/tactical7604-gif/hana-market/main/market.json",
  "asof": {
   "kr": "2026-12-30",
-  "us": "2026-12-30"
+  "us": "2026-12-31"
  },
- "asofLabel": "코스피·코스닥 12/30(수) · 미국 12/30(수) 마감",
- "headline": "올해 마지막 날 코스피 −1.16% 5,178·코스닥 +2.27% 779, 밤엔 나스닥 −1.11% 24,659",
+ "asofLabel": "코스피·코스닥 12/30(수) · 미국 12/31(목) 마감",
+ "headline": "한국 휴장, 미국은 올해 마지막 날 나스닥 −1.42% 24,379·유가 약 6% 급등",
  "ticker": [
   {
    "id": "kospi",
@@ -28,22 +28,18 @@
   {
    "id": "nasdaq",
    "name": "나스닥",
-   "value": 24659.05,
-   "chg": -277.28,
-   "pct": -1.11,
+   "value": 24379.35,
+   "chg": -350.47,
+   "pct": -1.42,
    "spark": "nasdaq"
   },
   {
    "id": "sp500",
    "name": "S&P 500",
-   "value": 7322.31,
-   "chg": -71.09,
-   "pct": -0.96,
+   "value": 7240.17,
+   "chg": -91.27,
+   "pct": -1.24,
    "series": [
-    [
-     "2026-12-09",
-     7257.45
-    ],
     [
      "2026-12-10",
      7049.49
@@ -98,21 +94,21 @@
     ],
     [
      "2026-12-30",
-     7322.31
+     7331.44
+    ],
+    [
+     "2026-12-31",
+     7240.17
     ]
    ]
   },
   {
    "id": "dow",
    "name": "다우",
-   "value": 49980.7,
-   "chg": -475.1,
-   "pct": -0.94,
+   "value": 49393.62,
+   "chg": -568.99,
+   "pct": -1.14,
    "series": [
-    [
-     "2026-12-09",
-     50737.17
-    ],
     [
      "2026-12-10",
      49148.41
@@ -167,7 +163,11 @@
     ],
     [
      "2026-12-30",
-     49980.7
+     49962.51
+    ],
+    [
+     "2026-12-31",
+     49393.62
     ]
    ]
   },
@@ -197,24 +197,24 @@
   {
    "id": "vix",
    "name": "VIX 공포지수",
-   "value": 16.86,
-   "chg": 1.31,
-   "pct": 8.42
+   "value": 18.5,
+   "chg": 1.68,
+   "pct": 10.0
   },
   {
    "id": "us10y",
    "name": "미 국채 10년",
-   "value": 5.06,
-   "chg": 0.0,
+   "value": 5.18,
+   "chg": 0.12,
    "unit": "%",
    "bp": true
   },
   {
    "id": "wti",
    "name": "WTI 유가",
-   "value": 76.36,
-   "chg": -2.57,
-   "pct": -3.26,
+   "value": 80.74,
+   "chg": 4.38,
+   "pct": 5.74,
    "unit": "$"
   }
  ],
@@ -679,12 +679,12 @@
   },
   "nasdaq": {
    "name": "나스닥",
-   "session": "12/30(수)",
-   "sessionNote": "한국시간 12/31(목) 새벽 6시 마감",
+   "session": "12/31(목)",
+   "sessionNote": "한국시간 1/1(금) 새벽 6시 마감",
    "cur": "$",
-   "value": 24659.05,
-   "chg": -277.28,
-   "pct": -1.11,
+   "value": 24379.35,
+   "chg": -350.47,
+   "pct": -1.42,
    "series": [
     [
      "2026-11-13",
@@ -812,168 +812,176 @@
     ],
     [
      "2026-12-30",
-     24659.05
+     24729.82
+    ],
+    [
+     "2026-12-31",
+     24379.35
     ]
    ],
    "notes": [
     {
-     "d": "2026-12-29",
-     "t": "−0.61%, 금리 부담에 이틀째 하락"
+     "d": "2026-12-30",
+     "t": "−0.83%, AI 우려·FOMC 의사록에 하락"
     },
     {
-     "d": "2026-12-30",
-     "t": "−1.11%, AI 우려·FOMC 의사록에 사흘째 하락"
+     "d": "2026-12-31",
+     "t": "−1.42%, 이란 공습 검토 보도·유가 급등에 올해 마감"
     }
    ],
-   "summary": "수요일 미국 장은 다우 −0.94%(49,980.70), S&P500 −0.96%(7,322.31), 나스닥 −1.11%(24,659.05)로 마감했어요. AI 사업 지속 가능성에 대한 우려와 FOMC 의사록에서 확인된 추가 금리 인상 가능성이 겹쳤어요. 보안주 크라우드스트라이크는 +4.1% 올랐지만 스페이스X는 −3.7% 내렸고, 마이크론은 약 2.0% 내렸어요.",
+   "summary": "목요일 미국 장은 다우 −1.14%(49,393.62), S&P500 −1.24%(7,240.17), 나스닥 −1.42%(24,379.35)로 올해를 마쳤어요. 이란 재공습을 검토한다는 보도에 유가가 약 6% 뛰고 미 국채 10년 금리가 약 5.18%로 올랐어요. 구리 관세 소식에 프리포트맥모란은 +12.4% 올랐지만 엔비디아는 −1.7% 내렸어요.",
    "chips": [
-    "나스닥 −1.11%",
-    "다우 49,981",
-    "FOMC 의사록",
-    "WTI 약 76.36달러"
+    "나스닥 −1.42%",
+    "다우 49,394",
+    "WTI 약 80.74달러",
+    "10년 금리 약 5.18%"
    ],
    "listNote": "종목 등락률은 마감값 기준이에요. 매체마다 조금 달라요.",
    "up": [
     {
-     "name": "크라우드스트라이크",
-     "code": "CRWD",
-     "pct": 4.1,
+     "name": "프리포트맥모란",
+     "code": "FCX",
+     "pct": 12.4,
      "why": [
-      "보안 회사로 약 4.1% 올랐어요.",
-      "AI를 이용한 사이버 공격 우려에 보안 수요 기대가 꼽혔어요.",
-      "팔로알토네트웍스도 약 3.3% 올랐어요."
+      "구리 광산 회사로 약 12.4% 올랐어요.",
+      "미국이 1월 1일부터 정련 구리 수입에 15% 관세를 매긴다는 소식이 꼽혔어요.",
+      "서던코퍼도 약 5.2% 올랐어요."
+     ]
+    },
+    {
+     "name": "서던코퍼",
+     "code": "SCCO",
+     "pct": 5.2,
+     "why": [
+      "구리 광산 회사로 약 5.2% 올랐어요.",
+      "구리 관세 소식에 구리 관련주가 함께 강했어요.",
+      "유가 급등과 달리 지수는 내렸어요."
      ]
     }
    ],
    "big": [
     {
-     "name": "마이크론",
-     "pct": -1.98,
-     "code": "MU"
+     "name": "엔비디아",
+     "pct": -1.7,
+     "code": "NVDA"
     },
     {
-     "name": "크라우드스트라이크",
-     "pct": 4.1,
-     "code": "CRWD"
+     "name": "프리포트맥모란",
+     "pct": 12.4,
+     "code": "FCX"
     }
    ],
    "down": [
     {
-     "name": "스페이스X",
-     "code": "SPCX",
-     "pct": -3.7,
+     "name": "엔비디아",
+     "code": "NVDA",
+     "pct": -1.7,
      "why": [
-      "우주·AI 관련 회사로 약 3.7% 내렸어요.",
-      "엔지니어들이 다른 AI 모델을 썼다는 보도가 꼽혔어요.",
-      "AI 사업 지속 가능성에 대한 우려가 번졌어요."
+      "AI 반도체 회사로 약 1.7% 내렸어요.",
+      "AI 사업 지속 가능성에 대한 우려가 이어졌어요.",
+      "정보기술 업종 지수도 약 1.6% 내렸어요."
      ]
     },
     {
-     "name": "마이크론",
-     "code": "MU",
-     "pct": -1.98,
+     "name": "모더나",
+     "code": "MRNA",
+     "pct": -3.0,
      "why": [
-      "메모리 반도체 회사로 약 2.0% 내린 698.22달러에 마감했어요.",
-      "전날 약 4.5% 내린 뒤 낙폭이 이어졌어요.",
-      "칩 수출 규제 우려도 남아 있어요."
+      "바이오 회사로 약 3% 내렸어요.",
+      "그래도 연간으로는 크게 오른 종목으로 꼽혔어요.",
+      "이날은 시장 전체가 약했어요."
      ]
     }
    ],
-   "downNote": "AI·반도체 우려에 대형 기술주가 약했어요.",
+   "downNote": "유가·금리 부담에 기술주가 약했어요.",
    "sources": [
     [
-     "Reuters(LSE) · Wall Street slumps as AI uncertainty flares",
-     "https://www.lse.co.uk/news/us-stocks-wall-street-slumps-as-ai-uncertainty-flares-8kl6n3rby7haiq6.html"
+     "Reuters(LSE) · Equities stumble towards their weakest year since 2022",
+     "https://www.lse.co.uk/news/us-stocks-equities-stumble-towards-their-weakest-year-since-2022-as-ai-worries-rate-hikes-weigh-nfm9tcl3ulce8p8.html"
     ],
     [
-     "3MinuteRead · Dow drops below 50,000 as AI trade faces fresh doubts",
-     "https://3minuteread.com/news/07de38a9-0669-47ad-a015-139770e70c96"
+     "뉴스핌 · 뉴욕증시 프리뷰, 美 이란 재공습 우려에 선물 하락",
+     "https://www.newspim.com/news/view/20261231001089"
     ],
     [
-     "Globe and Street · Oil falls as US crude inventories unexpectedly rise",
-     "https://globeandstreet.com/news/oil-falls-as-us-crude-inventories-unexpectedly-rise/n1709"
+     "The National · Oil jumps more than 6% on final trading day of 2026",
+     "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
     ]
    ],
-   "upNote": "보안주가 강했어요."
+   "upNote": "구리 관련주가 강했어요."
   }
  },
  "mustKnow": {
-  "oneLine": "수요일 코스피는 반도체 약세에 1.16% 내린 5,178로 올해를 마쳤고, 코스닥은 2.27% 올랐어요. 밤사이 미국은 AI 우려와 FOMC 의사록에 나스닥이 1.11% 내렸어요.",
+  "oneLine": "한국은 12/31 휴장이었고, 미국은 올해 마지막 날 이란 공습 검토 보도에 유가가 약 6% 뛰며 나스닥이 1.42% 내린 24,379로 마감했어요.",
   "cards": [
-   {
-    "icon": "📉",
-    "tag": "지수",
-    "title": "코스피 −1.16%, 5,178",
-    "facts": [
-     "코스피가 1.16% 내린 5,177.80으로 올해 거래를 마쳤어요. 연간으로는 22.9% 안팎 올랐어요.",
-     "코스닥은 2.27% 오른 779.11로 사흘째 올랐어요."
-    ],
-    "mine": "두 지수 방향이 정반대였어요.",
-    "easy": "큰 주식은 내리고 작은 주식은 올랐어요."
-   },
-   {
-    "icon": "💸",
-    "tag": "수급",
-    "title": "개인 약 1.14조 매수",
-    "facts": [
-     "개인이 코스피에서 약 1조 1,406억 원을 샀어요.",
-     "기관 약 9,194억, 외국인 약 2,444억 원을 팔았어요."
-    ],
-    "mine": "개인이 받아도 지수는 내렸어요.",
-    "easy": "개인이 많이 샀어요."
-   },
-   {
-    "icon": "🧬",
-    "tag": "바이오·전지",
-    "title": "삼성바이오로직스 +8.45%",
-    "facts": [
-     "에코프로머티 +18.42%, 에코프로비엠 +9.96%로 올랐어요.",
-     "삼성전자 −2.76%, SK하이닉스 −2.85%로 내렸어요."
-    ],
-    "mine": "돈이 반도체에서 바이오·2차전지로 옮겨갔어요.",
-    "easy": "업종마다 온도차가 컸어요."
-   },
-   {
-    "icon": "🚀",
-    "tag": "코스닥",
-    "title": "상한가 10종목",
-    "facts": [
-     "강원에너지가 자회사 합병 소식에 상한가로 마감했어요.",
-     "기관·외국인이 코스닥을 함께 샀어요."
-    ],
-    "mine": "코스닥이 사흘째 강했어요.",
-    "easy": "작은 주식이 크게 올랐어요."
-   },
    {
     "icon": "🇺🇸",
     "tag": "미국",
-    "title": "나스닥 −1.11%, 24,659",
+    "title": "나스닥 −1.42%, 24,379",
     "facts": [
-     "다우 49,980.70(−0.94%), S&P500 7,322.31(−0.96%), 나스닥 24,659.05(−1.11%)로 마감했어요.",
-     "FOMC 의사록에서 추가 금리 인상 가능성이 확인됐어요."
+     "다우 49,393.62(−1.14%), S&P500 7,240.17(−1.24%), 나스닥 24,379.35(−1.42%)로 올해를 마쳤어요.",
+     "2022년 이후 가장 약한 연간 성적이라는 보도가 나왔어요."
     ],
-    "mine": "AI 우려와 금리 부담이 겹쳤어요.",
+    "mine": "마지막 날까지 하락이 이어졌어요.",
     "easy": "미국 주식이 내렸어요."
+   },
+   {
+    "icon": "🛢️",
+    "tag": "유가",
+    "title": "WTI 약 80.74달러, +5.74%",
+    "facts": [
+     "이란 재공습을 검토한다는 보도에 유가가 약 6% 뛰었어요.",
+     "최종 결정은 아직 없다는 보도예요."
+    ],
+    "mine": "유가 급등이 물가 걱정을 키웠어요.",
+    "easy": "기름값이 크게 올랐어요."
+   },
+   {
+    "icon": "🏦",
+    "tag": "금리",
+    "title": "미 국채 10년 약 5.18%",
+    "facts": [
+     "10년 금리가 장중 5.208%까지 올라 10월 14일 이후 가장 높았어요.",
+     "추가 금리 인상 우려가 이어졌어요."
+    ],
+    "mine": "금리 부담이 주식을 눌렀어요.",
+    "easy": "빌리는 돈값이 비싸졌어요."
+   },
+   {
+    "icon": "⛏️",
+    "tag": "구리",
+    "title": "프리포트맥모란 +12.4%",
+    "facts": [
+     "정련 구리 수입 관세 15% 소식에 구리주가 올랐어요.",
+     "서던코퍼도 약 5.2% 올랐어요."
+    ],
+    "mine": "지수 하락 속에서도 오른 업종이 있었어요.",
+    "easy": "구리 회사가 크게 올랐어요."
+   },
+   {
+    "icon": "🇰🇷",
+    "tag": "한국",
+    "title": "코스피 5,178로 올해 마감",
+    "facts": [
+     "코스피는 12/30 −1.16%인 5,177.80, 코스닥은 +2.27%인 779.11로 마쳤어요.",
+     "12/31 한국은 휴장이었어요."
+    ],
+    "mine": "새해 첫 거래에서 미국 하락을 반영해요.",
+    "easy": "한국 장은 쉬었어요."
    },
    {
     "icon": "📅",
     "tag": "일정",
-    "title": "12/31 한국 휴장",
+    "title": "1/1 한국·미국 휴장",
     "facts": [
-     "12/31(목) 한국은 쉬고 미국은 정상 거래해요. 1/1(금)은 한국·미국 모두 쉬어요.",
-     "원/달러는 2.7원 오른 1,333.0원이에요."
+     "1/1(금)은 한국·미국 모두 쉬어요.",
+     "원/달러는 12/30 기준 1,333.0원이에요."
     ],
-    "mine": "연말 휴장이 이어져요.",
-    "easy": "한국 장은 새해에 다시 열려요."
+    "mine": "연휴 뒤 첫 거래를 봐야 해요.",
+    "easy": "새해 첫날은 장이 쉬어요."
    }
   ],
   "calendar": [
-   {
-    "d": "12/31(목)",
-    "t": "한국 휴장 · 미국 정상 거래",
-    "note": "연말 마지막 날",
-    "imp": 1
-   },
    {
     "d": "1/1(금)",
     "t": "한국·미국 휴장",
@@ -987,9 +995,15 @@
     "imp": 2
    },
    {
+    "d": "1/5(화)",
+    "t": "미국 과잉생산 관세 의견 제출 마감",
+    "note": "공청회 1/25",
+    "imp": 2
+   },
+   {
     "d": "1/25(월)",
     "t": "미국 과잉생산 관세 공청회",
-    "note": "1/5 의견 제출 마감",
+    "note": "한국 15% 상한 여부",
     "imp": 2,
     "why": "한국 15% 상한이 최종 유지될지 정해지는 절차예요. 협의가 미흡하면 25%까지 오를 수 있어요."
    }
@@ -1012,32 +1026,38 @@
     "https://m.ddaily.co.kr/page/view/2026123015493901641"
    ],
    [
-    "Reuters(LSE) · Wall Street slumps as AI uncertainty flares",
-    "https://www.lse.co.uk/news/us-stocks-wall-street-slumps-as-ai-uncertainty-flares-8kl6n3rby7haiq6.html"
+    "Reuters(LSE) · Equities stumble towards their weakest year since 2022",
+    "https://www.lse.co.uk/news/us-stocks-equities-stumble-towards-their-weakest-year-since-2022-as-ai-worries-rate-hikes-weigh-nfm9tcl3ulce8p8.html"
    ],
    [
-    "3MinuteRead · Dow drops below 50,000 as AI trade faces fresh doubts",
-    "https://3minuteread.com/news/07de38a9-0669-47ad-a015-139770e70c96"
+    "뉴스핌 · 뉴욕증시 프리뷰, 美 이란 재공습 우려에 선물 하락",
+    "https://www.newspim.com/news/view/20261231001089"
    ],
    [
-    "Globe and Street · Oil falls as US crude inventories unexpectedly rise",
-    "https://globeandstreet.com/news/oil-falls-as-us-crude-inventories-unexpectedly-rise/n1709"
+    "The National · Oil jumps more than 6% on final trading day of 2026",
+    "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
    ]
   ],
   "radar": {
-   "label": "한국 12/30·미국 12/30 마감 · 신호 6개",
+   "label": "한국 12/30·미국 12/31 마감 · 신호 6개",
    "items": [
     {
      "name": "VIX 공포지수",
-     "value": "약 16.9",
+     "value": "약 18.5",
      "lv": 2,
-     "note": "전날 15.55 안팎에서 올랐어요. 정확한 마감값은 매체마다 달라요."
+     "note": "전날 16.82 안팎에서 올랐어요. 정확한 마감값은 매체마다 달라요."
     },
     {
      "name": "미 국채 10년 금리",
-     "value": "약 5.06%",
-     "lv": 2,
-     "note": "5% 위에 머물러 있어요."
+     "value": "약 5.18%",
+     "lv": 3,
+     "note": "장중 5.208%까지 올랐어요."
+    },
+    {
+     "name": "WTI 유가",
+     "value": "약 80.74달러",
+     "lv": 3,
+     "note": "이란 공습 검토 보도에 약 5.74% 올랐어요."
     },
     {
      "name": "외국인 수급",
@@ -1055,36 +1075,30 @@
      "name": "원/달러 환율",
      "value": "1,333.0원",
      "lv": 1,
-     "note": "2.7원 올랐어요."
-    },
-    {
-     "name": "WTI 유가",
-     "value": "약 76.36달러",
-     "lv": 1,
-     "note": "원유 재고 증가 보도에 약 3.3% 내렸어요."
+     "note": "12/30 기준이에요."
     }
    ],
-   "take": "한국은 반도체 약세와 코스닥 강세가 갈렸고, 미국은 AI 우려와 추가 금리 인상 가능성에 사흘째 내렸어요. 연말 휴장 뒤 새해 첫 거래를 봐야 해요."
+   "take": "미국은 이란 공습 검토 보도와 유가·금리 급등에 올해 마지막 날도 내렸어요. 연휴 뒤 새해 첫 거래에서 한국이 이를 어떻게 반영하는지 봐야 해요."
   },
   "watch": [
    {
+    "t": "이란 공습은 실제로?",
+    "now": "검토 보도 · 최종 결정 없음",
+    "why": "유가와 금리가 더 출렁일 수 있어요."
+   },
+   {
     "t": "추가 금리 인상은?",
-    "now": "FOMC 의사록 공개 · 10년 금리 약 5.06%",
+    "now": "10년 금리 약 5.18%",
     "why": "2027년 인상 신호가 얼마나 이어지는지가 관건이에요."
    },
    {
-    "t": "반도체 규제는?",
-    "now": "수출통제 관련 일정 임박",
-    "why": "삼성전자·SK하이닉스 흐름에 영향을 줄 수 있어요."
-   },
-   {
-    "t": "코스닥 강세는 이어질까?",
-    "now": "사흘째 상승 · 상한가 10종목",
-    "why": "새해 첫 거래에서 수급이 이어지는지 봐야 해요."
+    "t": "새해 첫 한국 장은?",
+    "now": "코스피 5,178로 올해 마감",
+    "why": "미국 하락과 반도체 규제를 반영해요."
    },
    {
     "t": "원/달러는?",
-    "now": "1,333.0원",
+    "now": "1,333.0원 (12/30)",
     "why": "달러 강세가 이어지는지 봐야 해요."
    }
   ]
@@ -1172,8 +1186,8 @@
   },
   "us": {
    "title": "2027년 말 S&P 500 목표 (월가)",
-   "now": 7322.31,
-   "nowLabel": "현재 7,322",
+   "now": 7240.17,
+   "nowLabel": "현재 7,240",
    "axis": [
     7000,
     9200
@@ -1335,12 +1349,12 @@
    "flag": "🇺🇸",
    "name": "미국",
    "tone": -1,
-   "toneLabel": "AI 우려·FOMC 의사록에 사흘째 하락",
-   "idx": "나스닥 24,659 −1.11%",
+   "toneLabel": "이란 공습 검토 보도·유가 급등에 올해 마감 하락",
+   "idx": "나스닥 24,379 −1.42%",
    "points": [
-    "다우 −0.94%(49,980.70), S&P500 −0.96%(7,322.31), 나스닥 −1.11%(24,659.05)로 마감했어요.",
-    "FOMC 의사록에서 추가 금리 인상 가능성이 확인됐어요.",
-    "보안주는 올랐고 스페이스X는 약 3.7% 내렸어요."
+    "다우 −1.14%(49,393.62), S&P500 −1.24%(7,240.17), 나스닥 −1.42%(24,379.35)로 마감했어요.",
+    "이란 재공습 검토 보도에 WTI가 약 5.74% 오른 80.74달러 안팎이었어요.",
+    "구리 관세 소식에 프리포트맥모란은 약 12.4% 올랐어요."
    ]
   },
   {
@@ -1382,16 +1396,16 @@
  ],
  "globalSources": [
   [
-   "Reuters(LSE) · Wall Street slumps as AI uncertainty flares",
-   "https://www.lse.co.uk/news/us-stocks-wall-street-slumps-as-ai-uncertainty-flares-8kl6n3rby7haiq6.html"
+   "Reuters(LSE) · Equities stumble towards their weakest year since 2022",
+   "https://www.lse.co.uk/news/us-stocks-equities-stumble-towards-their-weakest-year-since-2022-as-ai-worries-rate-hikes-weigh-nfm9tcl3ulce8p8.html"
   ],
   [
-   "3MinuteRead · Dow drops below 50,000 as AI trade faces fresh doubts",
-   "https://3minuteread.com/news/07de38a9-0669-47ad-a015-139770e70c96"
+   "뉴스핌 · 뉴욕증시 프리뷰, 美 이란 재공습 우려에 선물 하락",
+   "https://www.newspim.com/news/view/20261231001089"
   ],
   [
-   "Globe and Street · Oil falls as US crude inventories unexpectedly rise",
-   "https://globeandstreet.com/news/oil-falls-as-us-crude-inventories-unexpectedly-rise/n1709"
+   "The National · Oil jumps more than 6% on final trading day of 2026",
+   "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
   ],
   [
    "Straits Times · Nikkei set for 20% annual gain",
@@ -1496,9 +1510,9 @@
    }
   ],
   "us": [
-   "12/29(화) 금리 부담에 나스닥 −0.61%, S&P500 −0.34%로 내렸어요.",
-   "12/30(수) AI 우려와 FOMC 의사록에 나스닥 −1.11%, S&P500 −0.96%로 사흘째 내렸어요.",
-   "10년 국채 금리는 약 5.06%로 5% 위에 머물렀어요."
+   "12/30(수) AI 우려와 FOMC 의사록에 나스닥 −0.83%, S&P500 −0.84%로 내렸어요.",
+   "12/31(목) 이란 공습 검토 보도와 유가 급등에 나스닥 −1.42%, S&P500 −1.24%로 올해를 마쳤어요.",
+   "10년 국채 금리는 약 5.18%로 올랐어요."
   ],
   "take": "개인이 약 1.14조 원을 샀지만 기관과 외국인 매도에 코스피는 1.16% 내렸어요.",
   "sources": [
@@ -1519,16 +1533,16 @@
     "https://m.ddaily.co.kr/page/view/2026123015493901641"
    ],
    [
-    "Reuters(LSE) · Wall Street slumps as AI uncertainty flares",
-    "https://www.lse.co.uk/news/us-stocks-wall-street-slumps-as-ai-uncertainty-flares-8kl6n3rby7haiq6.html"
+    "Reuters(LSE) · Equities stumble towards their weakest year since 2022",
+    "https://www.lse.co.uk/news/us-stocks-equities-stumble-towards-their-weakest-year-since-2022-as-ai-worries-rate-hikes-weigh-nfm9tcl3ulce8p8.html"
    ],
    [
-    "3MinuteRead · Dow drops below 50,000 as AI trade faces fresh doubts",
-    "https://3minuteread.com/news/07de38a9-0669-47ad-a015-139770e70c96"
+    "뉴스핌 · 뉴욕증시 프리뷰, 美 이란 재공습 우려에 선물 하락",
+    "https://www.newspim.com/news/view/20261231001089"
    ],
    [
-    "Globe and Street · Oil falls as US crude inventories unexpectedly rise",
-    "https://globeandstreet.com/news/oil-falls-as-us-crude-inventories-unexpectedly-rise/n1709"
+    "The National · Oil jumps more than 6% on final trading day of 2026",
+    "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
    ]
   ]
  },
@@ -2315,9 +2329,52 @@
      }
     ],
     "take": "보안주는 올랐지만 AI·금리 우려가 시장 전체를 눌렀어요."
+   },
+   {
+    "icon": "🛢️",
+    "title": "이란 공습 검토 보도 → 유가 급등 → 미국 하락",
+    "when": "12/31 미국 장",
+    "steps": [
+     {
+      "t": "이란 재공습 검토 보도",
+      "s": "최종 결정 없음",
+      "dir": -1
+     },
+     {
+      "t": "WTI 유가",
+      "s": "약 80.74달러",
+      "v": "약 +5.74%",
+      "dir": 1
+     },
+     {
+      "t": "미 국채 10년 금리",
+      "s": "약 5.18%",
+      "v": "장중 5.208%",
+      "dir": 1
+     },
+     {
+      "t": "나스닥",
+      "s": "24,379.35",
+      "v": "−1.42%",
+      "dir": -1
+     }
+    ],
+    "take": "유가와 금리가 함께 뛰자 주식이 눌렸어요. 구리주만 관세 소식에 올랐어요."
    }
   ],
   "sources": [
+   [
+    "Reuters(LSE) · Equities stumble towards their weakest year since 2022",
+    "https://www.lse.co.uk/news/us-stocks-equities-stumble-towards-their-weakest-year-since-2022-as-ai-worries-rate-hikes-weigh-nfm9tcl3ulce8p8.html"
+   ],
+   [
+    "뉴스핌 · 뉴욕증시 프리뷰, 美 이란 재공습 우려에 선물 하락",
+    "https://www.newspim.com/news/view/20261231001089"
+   ],
+   [
+    "The National · Oil jumps more than 6% on final trading day of 2026",
+    "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
+   ],
    [
     "한국경제 · 거침없이 달린 코스피…5000선 지키고 올해 마침표",
     "https://www.hankyung.com/article/2026123014066"
@@ -2337,34 +2394,6 @@
    [
     "Reuters(LSE) · Wall Street slumps as AI uncertainty flares",
     "https://www.lse.co.uk/news/us-stocks-wall-street-slumps-as-ai-uncertainty-flares-8kl6n3rby7haiq6.html"
-   ],
-   [
-    "3MinuteRead · Dow drops below 50,000 as AI trade faces fresh doubts",
-    "https://3minuteread.com/news/07de38a9-0669-47ad-a015-139770e70c96"
-   ],
-   [
-    "Globe and Street · Oil falls as US crude inventories unexpectedly rise",
-    "https://globeandstreet.com/news/oil-falls-as-us-crude-inventories-unexpectedly-rise/n1709"
-   ],
-   [
-    "연합뉴스 · 코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
-    "https://www.yna.co.kr/view/AKR20261223132500008"
-   ],
-   [
-    "한국경제 · 기관 순매수에 코스피 5200 회복…희토류·건설·보안주 훈풍",
-    "https://www.hankyung.com/article/202612238391i"
-   ],
-   [
-    "머니투데이 · 외국인 14거래일 만에 사자…코스피 5220선 반등",
-    "https://www.mt.co.kr/stock/2026/12/23/2026122315153665628"
-   ],
-   [
-    "전자신문 · 코스피 0.97% 올라 5200선 마감…외국인 14거래일 만에 순매수",
-    "https://www.etnews.com/20261223000460?m=1"
-   ],
-   [
-    "비즈니스코리아 · 기관 1조원대 매수에 코스피 5,220선 반등…코스닥은 740선 후퇴",
-    "https://www.businesskorea.co.kr/news/articleView.html?idxno=284564"
    ]
   ]
  },
@@ -2503,13 +2532,13 @@
    {
     "icon": "📅",
     "title": "새해 첫 거래",
-    "d": "12/31~1/4",
-    "base": "12/31 한국 휴장·미국 정상 거래, 1/1 한국·미국 휴장이에요. 한국은 새해 첫 거래에서 반도체 규제와 미국 하락을 반영해요.",
+    "d": "1/1~1/4",
+    "base": "1/1 한국·미국 휴장이에요. 한국은 새해 첫 거래에서 미국 하락과 유가 급등을 반영해요.",
     "cases": [
      {
       "k": "재료가 겹치면",
       "p": [
-       "미국 하락과 금리 부담이 이어지면 크게 출렁일 수 있어요",
+       "유가·금리 부담이 이어지면 크게 출렁일 수 있어요",
        "코스닥 강세가 이어지는지 구분해서 봐야 해요"
       ]
      },
@@ -2682,79 +2711,66 @@
   ]
  },
  "quiz": {
-  "id": "2026-12-30",
-  "title": "12/30 마감 퀴즈 5문제",
+  "id": "2026-12-31",
+  "title": "12/31 미국 마감 퀴즈 5문제",
   "items": [
    {
-    "q": "12/30 코스피 종가는?",
+    "q": "12/31(현지) 미국 나스닥은?",
     "opts": [
-     "5,177.80",
-     "5,238.44",
-     "5,139.09"
-    ],
-    "a": 0,
-    "why": "1.16% 내린 5,177.80으로 올해를 마쳤어요."
-   },
-   {
-    "q": "12/30 코스닥은?",
-    "opts": [
-     "2.27% 상승",
-     "2.27% 하락",
-     "보합"
-    ],
-    "a": 0,
-    "why": "2.27% 오른 779.11로 마감했어요."
-   },
-   {
-    "q": "12/30 개인은 코스피에서 어땠을까?",
-    "opts": [
-     "약 1.14조 원 샀어요",
-     "약 1.14조 원 팔았어요",
-     "거래하지 않았어요"
-    ],
-    "a": 0,
-    "why": "기관·외국인 매도를 받았어요."
-   },
-   {
-    "q": "12/30(현지) 미국 나스닥은?",
-    "opts": [
-     "1.11% 상승",
-     "1.11% 하락",
+     "1.42% 상승",
+     "1.42% 하락",
      "보합"
     ],
     "a": 1,
-    "why": "1.11% 내린 24,659.05로 마감했어요."
+    "why": "1.42% 내린 24,379.35로 올해를 마쳤어요."
    },
    {
-    "q": "12/30 원/달러 환율은?",
+    "q": "이날 유가가 뛴 이유는?",
     "opts": [
-     "1,333.0원",
-     "1,240.5원",
-     "1,440.2원"
+     "이란 공습 검토 보도",
+     "원유 재고 감소",
+     "휴장"
     ],
     "a": 0,
-    "why": "전 거래일보다 2.7원 오른 1,333.0원이에요."
+    "why": "최종 결정은 아직 없다는 보도예요."
+   },
+   {
+    "q": "크게 오른 구리 회사는?",
+    "opts": [
+     "프리포트맥모란",
+     "엔비디아",
+     "모더나"
+    ],
+    "a": 0,
+    "why": "구리 관세 소식에 약 12.4% 올랐어요."
+   },
+   {
+    "q": "12/31 한국 증시는?",
+    "opts": [
+     "정상 거래",
+     "휴장",
+     "조기 마감"
+    ],
+    "a": 1,
+    "why": "연말 휴장일이었어요."
+   },
+   {
+    "q": "미 국채 10년 금리는?",
+    "opts": [
+     "약 3.18%",
+     "약 4.18%",
+     "약 5.18%"
+    ],
+    "a": 2,
+    "why": "장중 5.208%까지 올랐어요."
    }
   ]
  },
  "predict": {
-  "wk": "2026-12-31",
-  "title": "연말·새해 맞혀봐",
-  "intro": "연말·새해 큰 일정의 결과를 미리 골라 봐요. 맞히면 10점, 다 맞히면 보너스 10점이에요.",
+  "wk": "2027-01-01",
+  "title": "새해 첫 거래 맞혀봐",
+  "intro": "새해 첫 거래 결과를 미리 골라 봐요. 맞히면 10점, 다 맞히면 보너스 10점이에요.",
   "items": [
-   {
-    "id": "ndq-24659-1231",
-    "icon": "💻",
-    "q": "나스닥, 12/31(현지) 올해 마지막 거래일에 오를까?",
-    "d": "1/1(금) 새벽 6시 마감",
-    "lock": "2026-12-31T23:30:00+09:00",
-    "opts": [
-     "오른다",
-     "내린다"
-    ],
-    "rule": "12/31(미국 시간) 나스닥 종가 기준",
-    "tab": "movers"
-   },
    {
     "id": "kospi-5177-newyear",
     "icon": "📈",
@@ -2793,6 +2809,19 @@
     ],
     "rule": "새해 첫 거래일 코스닥 종가 기준",
     "tab": "movers"
+   },
+   {
+    "id": "wti-80-newyear",
+    "icon": "🛢️",
+    "q": "WTI 유가, 새해 첫 미국 거래일에 80달러 위일까?",
+    "d": "새해 첫 미국 거래일 마감",
+    "lock": "2027-01-04T23:30:00+09:00",
+    "opts": [
+     "80달러 이상",
+     "80달러 아래"
+    ],
+    "rule": "WTI 선물 종가 기준",
+    "tab": "movers"
    }
   ],
   "note": "마감 전까지는 몇 번이든 바꿀 수 있어요. 결과는 다음 업데이트 때 나와요. 점수만 쌓이는 놀이예요.",
@@ -2814,16 +2843,16 @@
     "https://m.ddaily.co.kr/page/view/2026123015493901641"
    ],
    [
-    "Reuters(LSE) · Wall Street slumps as AI uncertainty flares",
-    "https://www.lse.co.uk/news/us-stocks-wall-street-slumps-as-ai-uncertainty-flares-8kl6n3rby7haiq6.html"
+    "Reuters(LSE) · Equities stumble towards their weakest year since 2022",
+    "https://www.lse.co.uk/news/us-stocks-equities-stumble-towards-their-weakest-year-since-2022-as-ai-worries-rate-hikes-weigh-nfm9tcl3ulce8p8.html"
    ],
    [
-    "3MinuteRead · Dow drops below 50,000 as AI trade faces fresh doubts",
-    "https://3minuteread.com/news/07de38a9-0669-47ad-a015-139770e70c96"
+    "뉴스핌 · 뉴욕증시 프리뷰, 美 이란 재공습 우려에 선물 하락",
+    "https://www.newspim.com/news/view/20261231001089"
    ],
    [
-    "Globe and Street · Oil falls as US crude inventories unexpectedly rise",
-    "https://globeandstreet.com/news/oil-falls-as-us-crude-inventories-unexpectedly-rise/n1709"
+    "The National · Oil jumps more than 6% on final trading day of 2026",
+    "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
    ]
   ]
  },
@@ -3318,40 +3347,40 @@
   "items": [
    {
     "q": "오늘 주식시장 어땠어요?",
-    "short": "코스피가 1.16% 내린 5,177.80으로 올해를 마쳤어요.",
+    "short": "한국은 휴장, 미국 나스닥이 1.42% 내렸어요.",
     "a": [
-     "코스피는 1.16% 내린 5,177.80이에요.",
-     "코스닥은 2.27% 오른 779.11이에요.",
-     "연간 코스피는 22.9% 안팎 올랐어요."
+     "12/31 한국은 휴장이었어요.",
+     "미국 나스닥은 1.42% 내린 24,379.35예요.",
+     "코스피는 5,177.80으로 올해를 마쳤어요."
     ],
     "tab": "movers",
     "tabLabel": "급등락 보기"
    },
    {
-    "q": "반도체는 어땠어요?",
-    "short": "삼성전자와 SK하이닉스가 함께 내렸어요.",
+    "q": "유가는 왜 올랐어요?",
+    "short": "이란 공습 검토 보도 때문이에요.",
     "a": [
-     "삼성전자가 2.76% 내렸어요.",
-     "SK하이닉스는 2.85% 내렸어요.",
-     "바이오·2차전지주는 강했어요."
+     "WTI가 약 5.74% 오른 80.74달러 안팎이었어요.",
+     "최종 결정은 아직 없다는 보도예요.",
+     "10년 금리도 약 5.18%로 올랐어요."
     ],
-    "tab": "movers",
-    "tabLabel": "급등락 보기"
+    "tab": "chain",
+    "tabLabel": "연결고리 보기"
    },
    {
     "q": "미국 증시는 어땠어요?",
-    "short": "나스닥이 1.11% 내렸어요.",
+    "short": "3대 지수가 모두 1% 넘게 내렸어요.",
     "a": [
-     "나스닥이 1.11%, S&P500이 0.96% 내렸어요.",
-     "FOMC 의사록에서 추가 금리 인상 가능성이 확인됐어요.",
-     "보안주는 올랐어요."
+     "다우 −1.14%, S&P500 −1.24%, 나스닥 −1.42%예요.",
+     "엔비디아는 약 1.7% 내렸어요.",
+     "프리포트맥모란은 약 12.4% 올랐어요."
     ],
     "tab": "chain",
     "tabLabel": "연결고리 보기"
    },
    {
     "q": "외국인은 아직도 팔아요?",
-    "short": "수요일도 팔았어요.",
+    "short": "12/30에도 팔았어요.",
     "a": [
      "외국인이 약 2,444억 원을 팔았어요.",
      "기관은 약 9,194억 원을 팔았어요.",
@@ -3362,11 +3391,11 @@
    },
    {
     "q": "환율은 어떻게 됐어요?",
-    "short": "2.7원 오른 1,333.0원이에요.",
+    "short": "12/30 기준 1,333.0원이에요.",
     "a": [
      "전 거래일보다 2.7원 올랐어요.",
      "해외에서 1,000달러를 쓰면 약 133만 원이에요.",
-     "연말 휴장으로 한국 장은 쉬어요."
+     "연휴로 한국 장은 쉬어요."
     ],
     "tab": "wallet",
     "tabLabel": "생활비 보기"
@@ -3401,16 +3430,16 @@
     "https://m.ddaily.co.kr/page/view/2026123015493901641"
    ],
    [
-    "Reuters(LSE) · Wall Street slumps as AI uncertainty flares",
-    "https://www.lse.co.uk/news/us-stocks-wall-street-slumps-as-ai-uncertainty-flares-8kl6n3rby7haiq6.html"
+    "Reuters(LSE) · Equities stumble towards their weakest year since 2022",
+    "https://www.lse.co.uk/news/us-stocks-equities-stumble-towards-their-weakest-year-since-2022-as-ai-worries-rate-hikes-weigh-nfm9tcl3ulce8p8.html"
    ],
    [
-    "3MinuteRead · Dow drops below 50,000 as AI trade faces fresh doubts",
-    "https://3minuteread.com/news/07de38a9-0669-47ad-a015-139770e70c96"
+    "뉴스핌 · 뉴욕증시 프리뷰, 美 이란 재공습 우려에 선물 하락",
+    "https://www.newspim.com/news/view/20261231001089"
    ],
    [
-    "Globe and Street · Oil falls as US crude inventories unexpectedly rise",
-    "https://globeandstreet.com/news/oil-falls-as-us-crude-inventories-unexpectedly-rise/n1709"
+    "The National · Oil jumps more than 6% on final trading day of 2026",
+    "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
    ]
   ]
  },
@@ -3668,6 +3697,10 @@
    [
     "2026-12-30",
     "코스피 −1.16%(5,178) 올해 마감, 코스닥 +2.27%, 밤엔 나스닥 −1.11%"
+   ],
+   [
+    "2026-12-31",
+    "한국 휴장, 미국 나스닥 −1.42%(24,379) 올해 마감, 유가 약 +6%"
    ]
   ],
   "points": [
@@ -3675,14 +3708,14 @@
    "밤사이 미국은 쿠바 공습과 칩 규제에 나스닥이 0.55% 내렸고 희토류주는 급등했어요",
    "화요일엔 배당락에도 개인 매수에 코스피가 5,238로 반등했고 코스닥은 3.27% 급등했어요",
    "밤사이 미국은 금리 부담에 나스닥이 0.61% 내렸어요",
-   "수요일엔 반도체 약세에 코스피가 5,178로 올해를 마쳤고 코스닥은 2.27% 올랐어요",
-   "밤사이 미국은 AI 우려와 FOMC 의사록에 나스닥이 1.11% 내렸어요"
+   "목요일 한국은 쉬었고 미국은 이란 공습 검토 보도에 나스닥이 1.42% 내렸어요",
+   "유가가 약 6% 뛰고 10년 금리가 약 5.18%로 올랐어요"
   ],
-  "take": "연말 마지막 주는 급락·반등·엇갈림이 이어졌어요. 코스피는 연간 22.9% 안팎 오른 해로 마쳤어요.",
+  "take": "연말 마지막 주는 미국 하락과 유가 급등으로 마쳤어요. 코스피는 연간 22.9% 안팎 오른 해였어요.",
   "next": [
-   "12/31(목) 한국 휴장·미국 정상 거래",
    "1/1(금) 한국·미국 휴장",
-   "1월 초 CES 2027"
+   "1월 초 CES 2027",
+   "새해 첫 거래에서 미국 하락 반영 여부"
   ],
   "last": {
    "wk": "2026-12-21",
@@ -3749,8 +3782,8 @@
  "peek": {
   "hl": {
    "t": [
-    "코스피 −1.16%, 5,178 📉",
-    "코스닥 +2.27% 🚀"
+    "나스닥 −1.42%, 24,379 📉",
+    "유가 약 +6% 🛢️"
    ],
    "m": "peek"
   },
@@ -3764,7 +3797,7 @@
     "m": "cool"
    },
    "nasdaq": {
-    "t": "24,659, −1.11% 📉",
+    "t": "24,379, −1.42% 📉",
     "m": "sweat"
    }
   },
@@ -3778,7 +3811,7 @@
     "m": "cool"
    },
    "nasdaq": {
-    "t": "크라우드스트라이크 +4.1% 🔐",
+    "t": "프리포트맥모란 +12.4% ⛏️",
     "m": "cool"
    }
   },
@@ -3793,15 +3826,15 @@
    }
   },
   "oneLine": {
-   "t": "낮엔 엇갈리고 밤엔 하락 🌤️",
+   "t": "한국 휴장, 미국 하락 🌤️",
    "m": "peek"
   },
   "card1": {
-   "t": "코스피 5,178, 올해 마감 📉",
+   "t": "나스닥 24,379, 올해 마감 📉",
    "m": "sweat"
   },
   "card2": {
-   "t": "개인 약 1.14조 매수 💸",
+   "t": "WTI 약 80.74달러 🛢️",
    "m": "peek"
   },
   "brokers": {
@@ -3817,7 +3850,7 @@
    "m": "cool"
   },
   "globalMood": {
-   "t": "미국은 AI·금리 우려에 하락 🎢",
+   "t": "미국은 유가·금리 부담에 하락 🎢",
    "m": "sweat"
   },
   "flowToday": {
@@ -3829,7 +3862,7 @@
    "m": "sweat"
   },
   "predict": {
-   "t": "연말·새해 맞혀봐 🎯",
+   "t": "새해 첫 거래 맞혀봐 🎯",
    "m": "peek"
   },
   "league": {
@@ -3837,11 +3870,11 @@
    "m": "peek"
   },
   "ipo": {
-   "t": "연말 휴장 일정 확인 📅",
+   "t": "연휴 일정 확인 📅",
    "m": "peek"
   },
   "earn": {
-   "t": "마이크론 약 −2.0% 🧠",
+   "t": "엔비디아 약 −1.7% 🧠",
    "m": "sweat"
   },
   "weekly": {
